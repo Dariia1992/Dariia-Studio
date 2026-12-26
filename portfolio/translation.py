@@ -1,0 +1,22 @@
+from modeltranslation.translator import TranslationOptions, register
+from .models import Service, Project, ProjectImage, SiteSettings
+
+
+@register(Service)
+class ServiceTranslationOptions(TranslationOptions):
+    fields = ('title', 'description')
+
+
+@register(Project)
+class ProjectTranslationOptions(TranslationOptions):
+    fields = ('title', 'short_description', 'description', 'seo_title', 'seo_description')
+
+
+@register(ProjectImage)
+class ProjectImageTranslationOptions(TranslationOptions):
+    fields = ('alt_text',)
+
+
+@register(SiteSettings)
+class SiteSettingsTranslationOptions(TranslationOptions):
+    fields = ('headline', 'tagline', 'about', 'seo_title', 'seo_description')

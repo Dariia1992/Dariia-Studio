@@ -1,0 +1,215 @@
+
+{% extends "unfold/layouts/base.html" %}
+{% load i18n unfold %}
+
+{% block content %}
+
+<div class="flex flex-col gap-8">
+
+    <!-- Header -->
+    <div>
+        <h1 class="text-2xl font-semibold text-font-important-light dark:text-font-important-dark">
+            Dariia Studio CRM
+        </h1>
+        <p class="mt-2 text-sm text-base-500">
+            Обзор деятельности студии
+        </p>
+    </div>
+
+    <!-- Statistics -->
+    <div class="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
+
+        {% component "unfold/components/card.html" with title="Всего проектов" %}
+            <div class="text-3xl font-semibold text-primary-600 dark:text-primary-400">
+                {{ total_projects }}
+            </div>
+            <p class="mt-2 text-sm text-base-500">
+                Опубликовано: {{ published_projects }}
+            </p>
+        {% endcomponent %}
+
+        {% component "unfold/components/card.html" with title="Активные услуги" %}
+            <div class="text-3xl font-semibold text-primary-600 dark:text-primary-400">
+                {{ total_services }}
+            </div>
+        {% endcomponent %}
+
+        {% component "unfold/components/card.html" with title="Всего заявок" %}
+            <div class="text-3xl font-semibold">
+                {{ total_requests }}
+            </div>
+            <p class="mt-2 text-sm text-base-500">
+                Непрочитанных: {{ unread_requests }}
+            </p>
+        {% endcomponent %}
+
+        {% component "unfold/components/card.html" with title="Новые заявки" %}
+            <div class="text-3xl font-semibold text-blue-600 dark:text-blue-400">
+                {{ new_requests }}
+            </div>
+        {% endcomponent %}
+
+        {% component "unfold/components/card.html" with title="Заказы в работе" %}
+            <div class="text-3xl font-semibold text-orange-600 dark:text-orange-400">
+                {{ in_progress_requests }}
+            </div>
+        {% endcomponent %}
+
+        {% component "unfold/components/card.html" with title="Завершённые заказы" %}
+            <div class="text-3xl font-semibold text-green-600 dark:text-green-400">
+                {{ completed_requests }}
+            </div>
+        {% endcomponent %}
+
+    </div>
+
+    <!-- Finance -->
+    <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
+
+        {% component "unfold/components/card.html" with title="Потенциальный бюджет" %}
+            <div class="text-3xl font-semibold text-primary-600 dark:text-primary-400">
+                ₪{{ potential_budget|floatformat:2 }}
+            </div>
+            <p class="mt-2 text-sm text-base-500">
+                Общий бюджет активных заявок
+            </p>
+        {% endcomponent %}
+
+        {% component "unfold/components/card.html" with title="Бюджет завершённых заказов" %}
+            <div class="text-3xl font-semibold text-green-600 dark:text-green-400">
+                ₪{{ completed_budget|floatformat:2 }}
+            </div>
+        {% endcomponent %}
+
+    </div>
+
+    
+<!-- Monthly Requests Chart -->
+{% component "unfold/components/card.html" with title="Динамика заявок за 12 месяцев" %}
+    <div style="position: relative; height: 280px;">
+        <canvas id="requestsChart"></canvas>
+    </div>
+    {{ monthly_requests|json_script:"monthly-requests-data" }}
+{% endcomponent %}
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.min.js"></script>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const data = JSON.parse(document.getElementById('monthly-requests-data').textContent);
+
+        new Chart(document.getElementById('requestsChart'), {
+            type: 'bar',
+            data: {
+                labels: data.map(item => item.month),
+                datasets: [{
+                    label: 'Заявки',
+                    data: data.map(item => item.total),
+                    backgroundColor: 'rgba(147, 51, 234, 0.65)',
+                    borderColor: '#9333ea',
+                    borderWidth: 1,
+                    borderRadius: 6,
+                    maxBarThickness: 40
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: { legend: { display: false } },
+                scales: { y: { beginAtZero: true, ticks: { precision: 0 } } }
+            }
+        });
+    });
+</script>
+
+
+    <!-- Quick Actions -->
+    <div class="flex flex-wrap gap-3">
+
+        <a href="{% url 'admin:portfolio_project_add' %}"
+           class="rounded-default bg-primary-600 px-4 py-3 text-sm font-medium text-white">
+            + Добавить проект
+        </a>
+
+        <a href="{% url 'admin:portfolio_service_add' %}"
+           class="rounded-default border border-base-200 px-4 py-3 text-sm font-medium dark:border-base-700">
+            + Добавить услугу
+        </a>
+
+        <a href="{% url 'admin:portfolio_contactrequest_changelist' %}"
+           class="rounded-default border border-base-200 px-4 py-3 text-sm font-medium dark:border-base-700">
+            Все заявки
+        </a>
+
+    </div>
+
+    <!-- Latest Requests -->
+    {% component "unfold/components/card.html" with title="Последние заявки" %}
+
+        <div class="overflow-x-auto">
+            <table class="w-full text-left text-sm">
+
+                <thead>
+                    <tr class="border-b border-base-200 dark:border-base-700">
+                        <th class="p-3">Клиент</th>
+                        <th class="p-3">Услуга</th>
+                        <th class="p-3">Статус</th>
+                        <th class="p-3">Бюджет</th>
+                        <th class="p-3">Дата</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    {% for item in latest_requests %}
+                        <tr class="border-b border-base-200 dark:border-base-700">
+
+                            <td class="p-3 font-medium">
+                                <a href="{% url 'admin:portfolio_contactrequest_change' item.pk %}"
+                                   class="text-primary-600 dark:text-primary-400">
+                                    {{ item.name }}
+                                </a>
+                            </td>
+
+                            <td class="p-3">
+                                {{ item.service|default:"Не указана" }}
+                            </td>
+
+                            <td class="p-3">
+                                {{ item.get_status_display }}
+                            </td>
+
+                            <td class="p-3">
+                                {% if item.budget is not None %}
+                                    ₪{{ item.budget|floatformat:2 }}
+                                {% else %}
+                                    —
+                                {% endif %}
+                            </td>
+
+                            <td class="p-3">
+                                {{ item.created_at|date:"d.m.Y H:i" }}
+                            </td>
+
+                        </tr>
+
+                    {% empty %}
+
+                        <tr>
+                            <td colspan="5" class="p-6 text-center text-base-500">
+                                Пока нет заявок клиентов
+                            </td>
+                        </tr>
+
+                    {% endfor %}
+
+                </tbody>
+
+            </table>
+        </div>
+
+    {% endcomponent %}
+
+</div>
+
+{% endblock %}
