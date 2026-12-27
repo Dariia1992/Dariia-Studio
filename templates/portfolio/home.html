@@ -1,0 +1,51 @@
+
+{% extends 'portfolio/base.html' %}
+{% load static i18n %}
+
+{% block body_class %}home-page{% endblock %}
+
+{% block content %}
+
+<section class="home-hero">
+
+    <!-- Background -->
+    <div class="home-background" aria-hidden="true"></div>
+    <div class="home-overlay" aria-hidden="true"></div>
+
+    <!-- Content -->
+    <div class="home-content">
+
+        <div class="home-intro">
+
+            <span class="home-eyebrow">{% trans "Independent Digital Studio" %}</span>
+
+            <h1 class="home-title">{{ site_settings.studio_name|default:"Dariia Studio" }}</h1>
+
+            <p class="home-description">
+                {% if site_settings.headline %}
+                    {{ site_settings.headline }}
+                {% else %}
+                    {% trans "Web development, backend solutions and business automation." %}
+                {% endif %}
+            </p>
+
+        </div>
+
+        <!-- Navigation -->
+        <nav class="home-navigation" aria-label="{% trans 'Main navigation' %}">
+
+            <a href="{% url 'portfolio:about' %}" class="home-nav-link">{% trans "About" %}</a>
+
+            <a href="{% url 'portfolio:services' %}" class="home-nav-link">{% trans "Services" %}</a>
+
+            <a href="{% url 'portfolio:projects' %}" class="home-nav-link">{% trans "Projects" %}</a>
+
+            <a href="{% url 'portfolio:contact' %}" class="home-nav-link">{% trans "Contact" %}</a>
+
+        </nav>
+
+    </div>
+
+</section>
+
+{% endblock %}

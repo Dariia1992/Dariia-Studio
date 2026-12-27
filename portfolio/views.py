@@ -1,3 +1,74 @@
-from django.shortcuts import render
+import logging
+from django.shortcuts import render, redirect, get_object_or_404
+from django.contrib import messages
+from django.core.mail import send_mail
+from django.conf import settings
+from django.utils.translation import gettext as _
+from .models import Service, Project, SiteSettings
+from .forms import ContactRequestForm
 
-# Create your views here.
+logger = logging.getLogger(__name__)
+
+
+def home(request):
+    services = Service.objects.filter(is_active=True)
+    projects = Project.objects.filter(is_published=True, is_featured=True)
+    return render(request, 'portfolio/home.html', {'services': services, 'projects': projects})
+
+
+def about(request):
+    return render(request, 'portfolio/about.html')
+
+
+def services(request):
+    services = Service.objects.filter(is_active=True)
+    return render(request, 'portfolio/services.html', {'services': services})
+
+
+def projects(request):
+    projects = Project.objects.filter(is_published=True)
+    return render(request, 'portfolio/projects.html', {'projects': projects})
+
+
+def project_detail(request, slug):
+    project = get_object_or_404(Project.objects.prefetch_related('images'), slug=slug, is_published=True)
+    return render(request, 'portfolio/project_detail.html', {'project': project})
+
+
+def contact(request):
+    form = ContactRequestForm(request.POST if request.method == 'POST' else None)
+
+    if request.method == 'POST' and form.is_valid():
+        contact_request = form.save()
+        notify_new_request(contact_request)
+        messages.success(request, _('Thank you! Your request has been sent successfully.'))
+        return redirect('portfolio:contact')
+
+    return render(request, 'portfolio/contact.html', {'form': form})
+
+
+def privacy_policy(request):
+    return render(request, 'portfolio/privacy_policy.html')
+
+
+def notify_new_request(contact_request):
+    site_settings = SiteSettings.objects.first()
+
+    if not site_settings or not site_settings.email:
+        return
+
+    subject = f'Новая заявка | Dariia Studio #{contact_request.pk}'
+
+    message = (
+        f'Клиент: {contact_request.name}\n'
+        f'Email: {contact_request.email or "Не указан"}\n'
+        f'Телефон: {contact_request.phone or "Не указан"}\n'
+        f'Услуга: {contact_request.service or "Не указана"}\n'
+        f'Бюджет: {contact_request.budget if contact_request.budget is not None else "Не указан"}\n\n'
+        f'Сообщение:\n{contact_request.message}'
+    )
+
+    try:
+        send_mail(subject, message, settings.DEFAULT_FROM_EMAIL, [site_settings.email], fail_silently=False)
+    except Exception:
+        logger.exception('Ошибка отправки уведомления о заявке #%s', contact_request.pk)
