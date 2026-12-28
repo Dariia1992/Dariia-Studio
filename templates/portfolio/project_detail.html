@@ -1,0 +1,164 @@
+{% extends 'portfolio/base.html' %}
+{% load static i18n %}
+
+{% block title %}{{ project.seo_title|default:project.title }} | Dariia Studio{% endblock %}
+
+{% block meta_description %}{{ project.seo_description|default:project.short_description }}{% endblock %}
+
+{% block body_class %}project-detail-page{% endblock %}
+
+{% block content %}
+
+<section class="project-detail-section">
+
+    <div class="services-background" aria-hidden="true"></div>
+    <div class="services-overlay" aria-hidden="true"></div>
+
+    <div class="container project-detail-container">
+
+        <div class="project-detail-heading">
+
+            <a href="{% url 'portfolio:projects' %}" class="project-back-link">{% trans "All projects" %}</a>
+
+            <span class="section-eyebrow">{{ project.get_category_display }}</span>
+
+            <h1 class="section-title">{{ project.title }}</h1>
+
+            <p class="section-description">{{ project.short_description }}</p>
+
+        </div>
+
+        {% if project.image %}
+
+            <div class="project-detail-cover">
+                <img src="{{ project.image.url }}" alt="{{ project.title }}" fetchpriority="high">
+            </div>
+
+        {% endif %}
+
+        <div class="project-detail-grid">
+
+            <div class="project-detail-description">
+
+                <span class="section-eyebrow">{% trans "Overview" %}</span>
+
+                <h2>{% trans "About the project" %}</h2>
+
+                <div class="project-detail-text">
+                    {{ project.description|linebreaks }}
+                </div>
+
+            </div>
+
+            <aside class="project-detail-info">
+
+                <h2>{% trans "Project details" %}</h2>
+
+                <div class="project-info-item">
+                    <span>{% trans "Category" %}</span>
+                    <p>{{ project.get_category_display }}</p>
+                </div>
+
+                {% if project.technologies %}
+
+                    <div class="project-info-item">
+                        <span>{% trans "Technologies" %}</span>
+                        <p>{{ project.technologies }}</p>
+                    </div>
+
+                {% endif %}
+
+                <div class="project-detail-links">
+
+                    {% if project.website_url %}
+
+                        <a href="{{ project.website_url }}" target="_blank" rel="noopener noreferrer" class="studio-button">
+                            <i class="bi bi-globe"></i>
+                            {% trans "Visit website" %}
+                        </a>
+
+                    {% endif %}
+
+                    {% if project.github_url %}
+
+                        <a href="{{ project.github_url }}" target="_blank" rel="noopener noreferrer" class="studio-button">
+                            <i class="bi bi-github"></i>
+                            GitHub
+                        </a>
+
+                    {% endif %}
+
+                </div>
+
+            </aside>
+
+        </div>
+
+        {% if project.images.all %}
+
+            <div class="project-gallery">
+
+                <div class="section-heading">
+                    <span class="section-eyebrow">{% trans "A closer look" %}</span>
+                    <h2>{% trans "Project Gallery" %}</h2>
+                </div>
+
+                <div class="project-gallery-grid">
+
+                    {% for photo in project.images.all %}
+
+                        <button type="button" class="project-gallery-item" data-bs-toggle="modal" data-bs-target="#projectImageModal" data-image="{{ photo.image.url }}" data-alt="{{ photo.alt_text|default:project.title }}" aria-label="{% trans 'Enlarge image' %} {{ forloop.counter }}">
+
+                            <img src="{{ photo.image.url }}" alt="{{ photo.alt_text|default:project.title }}" loading="lazy">
+
+                        </button>
+
+                    {% endfor %}
+
+                </div>
+
+            </div>
+
+        {% endif %}
+
+        <div class="services-cta">
+
+            <h2>{% trans "Want something similar?" %}</h2>
+
+            <p>{% trans "Let's create a digital solution tailored to your business." %}</p>
+
+            <a href="{% url 'portfolio:contact' %}" class="studio-button">{% trans "Discuss your project" %}</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- IMAGE MODAL -->
+
+<div class="modal fade project-image-modal" id="projectImageModal" tabindex="-1" aria-label="{% trans 'Project image' %}" aria-hidden="true">
+
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="{% trans 'Close' %}"></button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <img id="projectModalImage" alt="">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

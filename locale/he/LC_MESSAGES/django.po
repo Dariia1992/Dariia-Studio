@@ -1,0 +1,356 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Dariia Studio 1.0\n"
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : (n == 2) ? 1 : 2;\n"
+
+msgid "I agree to the Privacy Policy"
+msgstr "אני מסכים/ה למדיניות הפרטיות"
+
+msgid "Your name"
+msgstr "השם שלך"
+
+msgid "Email"
+msgstr "דואר אלקטרוני"
+
+msgid "Phone"
+msgstr "טלפון"
+
+msgid "Service"
+msgstr "שירות"
+
+msgid "Estimated budget (ILS)"
+msgstr "תקציב משוער (₪)"
+
+msgid "Tell me about your project"
+msgstr "ספרו לי על הפרויקט שלכם"
+
+msgid "Describe your project"
+msgstr "תארו את הפרויקט שלכם"
+
+msgid "Select a service"
+msgstr "בחרו שירות"
+
+msgid "Invalid submission."
+msgstr "שליחת הטופס אינה תקינה."
+
+msgid "Please provide your email or phone number."
+msgstr "יש להזין כתובת דואר אלקטרוני או מספר טלפון."
+
+msgid "Thank you! Your request has been sent successfully."
+msgstr "תודה! הפנייה שלכם נשלחה בהצלחה."
+
+msgid "All rights reserved."
+msgstr "כל הזכויות שמורות."
+
+msgid "Privacy Policy"
+msgstr "מדיניות פרטיות"
+
+msgid "Main navigation"
+msgstr "תפריט ניווט ראשי"
+
+msgid "About"
+msgstr "אודות"
+
+msgid "Services"
+msgstr "שירותים"
+
+msgid "Projects"
+msgstr "פרויקטים"
+
+msgid "Contact"
+msgstr "יצירת קשר"
+
+msgid "Toggle menu"
+msgstr "פתיחה וסגירה של התפריט"
+
+msgid "Meet Dariia, an independent web and backend developer creating websites, digital solutions and business automation."
+msgstr "הכירו את דריה, מפתחת אתרים ו-Backend עצמאית המתמחה בבניית אתרים, פתרונות דיגיטליים ואוטומציה לעסקים."
+
+msgid "Behind the code"
+msgstr "מאחורי הקוד"
+
+msgid "Hi, I'm Dariia."
+msgstr "היי, אני דריה."
+
+msgid "Web & Backend Developer"
+msgstr "מפתחת אתרים ו-Backend"
+
+msgid "I create digital solutions that combine design, technology and business logic."
+msgstr "אני יוצרת פתרונות דיגיטליים המשלבים עיצוב, טכנולוגיה ולוגיקה עסקית."
+
+msgid "My goal is to build websites and applications that are not only visually appealing but also reliable, functional and useful for your business."
+msgstr "המטרה שלי היא לפתח אתרים ואפליקציות שלא רק נראים מצוין, אלא גם אמינים, פונקציונליים ומעניקים ערך אמיתי לעסק שלכם."
+
+msgid "From the first idea to the final line of code."
+msgstr "מהרעיון הראשון ועד לשורת הקוד האחרונה."
+
+msgid "Explore my projects"
+msgstr "לצפייה בפרויקטים שלי"
+
+msgid "Tools of the trade"
+msgstr "הכלים שלי"
+
+msgid "My Technology Stack"
+msgstr "הטכנולוגיות שלי"
+
+msgid "How I work"
+msgstr "איך אני עובדת"
+
+msgid "My Approach"
+msgstr "שיטת העבודה שלי"
+
+msgid "Understand"
+msgstr "אפיון והבנה"
+
+msgid "Every project starts with understanding your business, goals and needs."
+msgstr "כל פרויקט מתחיל בהבנת העסק שלכם, המטרות והצרכים שלכם."
+
+msgid "Design"
+msgstr "עיצוב"
+
+msgid "Creating a clear structure and a visual identity that reflects your business."
+msgstr "יצירת מבנה ברור וזהות חזותית המשקפת את העסק שלכם."
+
+msgid "Develop"
+msgstr "פיתוח"
+
+msgid "Building reliable, responsive and functional digital solutions."
+msgstr "פיתוח פתרונות דיגיטליים אמינים, פונקציונליים ומותאמים לכל סוגי המסכים."
+
+msgid "Launch"
+msgstr "השקה"
+
+msgid "Testing, optimization and preparing your project for the real world."
+msgstr "בדיקות, אופטימיזציה והכנת הפרויקט שלכם להשקה."
+
+msgid "From idea to reality."
+msgstr "מרעיון למציאות."
+
+msgid "Let's build something meaningful together."
+msgstr "בואו ניצור יחד משהו בעל משמעות."
+
+msgid "Let's work together"
+msgstr "בואו נעבוד יחד"
+
+msgid "Close"
+msgstr "סגירה"
+
+msgid "Contact Dariia Studio to discuss your website, web application or business automation project."
+msgstr "צרו קשר עם Dariia Studio כדי לדבר על בניית אתר, פיתוח אפליקציית ווב או אוטומציה לעסק שלכם."
+
+msgid "Get in touch"
+msgstr "יצירת קשר"
+
+msgid "Let's Talk"
+msgstr "בואו נדבר"
+
+msgid "Every great project starts with a conversation."
+msgstr "כל פרויקט מוצלח מתחיל בשיחה."
+
+msgid "Start something new"
+msgstr "התחלה חדשה"
+
+msgid "Have an idea?"
+msgstr "יש לכם רעיון?"
+
+msgid "Whether you need a website, an online store, a custom web application or business automation, let's discuss how I can help bring your ideas to life."
+msgstr "בין אם אתם צריכים אתר, חנות אונליין, אפליקציית ווב בהתאמה אישית או אוטומציה לעסק, בואו נדבר על הדרך להפוך את הרעיונות שלכם למציאות."
+
+msgid "Start a conversation"
+msgstr "בואו נתחיל לדבר"
+
+msgid "Location"
+msgstr "מיקום"
+
+msgid "Israel · Available worldwide"
+msgstr "ישראל · שירות ללקוחות ברחבי העולם"
+
+msgid "Fill out the form and I will get back to you."
+msgstr "מלאו את הטופס ואחזור אליכם בהקדם."
+
+msgid "I agree to the"
+msgstr "אני מסכים/ה ל"
+
+msgid "Send request"
+msgstr "שליחת פנייה"
+
+msgid "Independent Digital Studio"
+msgstr "סטודיו דיגיטלי עצמאי"
+
+msgid "Websites of Any Complexity"
+msgstr "בניית אתרים בכל רמת מורכבות"
+
+msgid "From landing pages to online stores and complex web applications. Development, automation and digital solutions for your business."
+msgstr "מדפי נחיתה ועד חנויות אונליין ואפליקציות ווב מורכבות. פיתוח, אוטומציה ופתרונות דיגיטליים לעסק שלכם."
+
+msgid "Learn how Dariia Studio collects, uses and protects your personal information."
+msgstr "מידע על האופן שבו Dariia Studio אוספת, משתמשת ומגינה על המידע האישי שלכם."
+
+msgid "Legal information"
+msgstr "מידע משפטי"
+
+msgid "Your privacy matters."
+msgstr "הפרטיות שלכם חשובה."
+
+msgid "1. Introduction"
+msgstr "1. מבוא"
+
+msgid "Dariia Studio respects your privacy. This policy explains how personal information submitted through this website is collected, used and protected."
+msgstr "Dariia Studio מכבדת את פרטיותכם. מדיניות זו מסבירה כיצד נאסף, נשמר ומשמש מידע אישי הנמסר באמצעות האתר וכיצד הוא מוגן."
+
+msgid "2. Information We Collect"
+msgstr "2. המידע שאנו אוספים"
+
+msgid "When you submit a contact request, we may collect your name, email address, phone number, selected service, estimated budget and project description."
+msgstr "בעת שליחת פנייה באמצעות האתר, אנו עשויים לאסוף את שמכם, כתובת הדואר האלקטרוני, מספר הטלפון, השירות שנבחר, התקציב המשוער ותיאור הפרויקט."
+
+msgid "Providing this information is voluntary. However, without sufficient contact information, we may be unable to respond to your request."
+msgstr "מסירת מידע זה היא מרצונכם החופשי. עם זאת, ללא פרטי התקשרות מספקים, ייתכן שלא נוכל להשיב לפנייתכם."
+
+msgid "3. How We Use Your Information"
+msgstr "3. השימוש במידע שלכם"
+
+msgid "Your information is used to respond to inquiries, discuss potential projects, prepare proposals, manage client communication and provide requested services."
+msgstr "המידע שלכם משמש למענה לפניות, לדיון בפרויקטים פוטנציאליים, להכנת הצעות מחיר, לניהול התקשורת עם לקוחות ולמתן השירותים המבוקשים."
+
+msgid "4. Data Storage and Security"
+msgstr "4. שמירת מידע ואבטחת מידע"
+
+msgid "Personal information is stored in our internal systems. We take reasonable technical and organizational measures to protect it against unauthorized access, disclosure or loss."
+msgstr "מידע אישי נשמר במערכות הפנימיות שלנו. אנו נוקטים אמצעים טכניים וארגוניים סבירים להגנה מפני גישה בלתי מורשית, חשיפה או אובדן מידע."
+
+msgid "5. Third-Party Services"
+msgstr "5. שירותי צד שלישי"
+
+msgid "We do not sell personal information. Information may be processed by hosting, email and other service providers necessary to operate the website and respond to requests, or disclosed where required by law."
+msgstr "איננו מוכרים מידע אישי. המידע עשוי להיות מעובד על ידי ספקי אחסון, שירותי דואר אלקטרוני וספקי שירותים נוספים הנדרשים להפעלת האתר ולמענה לפניות, או להימסר כאשר הדבר נדרש על פי דין."
+
+msgid "6. Cookies and External Resources"
+msgstr "6. עוגיות ומשאבים חיצוניים"
+
+msgid "This website may use essential cookies for security, language preferences and website functionality. External resources may receive technical information, such as your IP address, when loaded by your browser."
+msgstr "האתר עשוי להשתמש בעוגיות חיוניות לצורכי אבטחה, שמירת העדפות שפה ותפקוד תקין של האתר. בעת טעינת משאבים חיצוניים באמצעות הדפדפן, ספקיהם עשויים לקבל מידע טכני, כגון כתובת ה-IP שלכם."
+
+msgid "7. Data Retention"
+msgstr "7. תקופת שמירת המידע"
+
+msgid "Personal information is retained for as long as reasonably necessary to respond to requests, manage business relationships and comply with applicable legal obligations."
+msgstr "מידע אישי נשמר למשך הזמן הנדרש באופן סביר למענה לפניות, לניהול קשרים עסקיים ולעמידה בחובות החוקיות החלות."
+
+msgid "8. Your Rights"
+msgstr "8. הזכויות שלכם"
+
+msgid "Subject to applicable law, you may request access to your personal information, correction of inaccurate information or deletion where applicable."
+msgstr "בכפוף להוראות הדין החל, באפשרותכם לבקש לעיין במידע האישי שלכם, לתקן מידע שאינו מדויק או לבקש את מחיקתו במקרים המתאימים."
+
+msgid "9. Changes to This Policy"
+msgstr "9. שינויים במדיניות הפרטיות"
+
+msgid "This Privacy Policy may be updated to reflect changes in website functionality, business practices or legal requirements."
+msgstr "מדיניות פרטיות זו עשויה להתעדכן בהתאם לשינויים בתפקוד האתר, בפעילות העסקית או בדרישות החוק."
+
+msgid "10. Contact Information"
+msgstr "10. פרטי התקשרות"
+
+msgid "For questions regarding this Privacy Policy or your personal information, please contact Dariia Studio."
+msgstr "לשאלות בנוגע למדיניות פרטיות זו או למידע האישי שלכם, ניתן לפנות אל Dariia Studio."
+
+msgid "Back to homepage"
+msgstr "חזרה לדף הבית"
+
+msgid "All projects"
+msgstr "כל הפרויקטים"
+
+msgid "Overview"
+msgstr "סקירה כללית"
+
+msgid "About the project"
+msgstr "אודות הפרויקט"
+
+msgid "Project details"
+msgstr "פרטי הפרויקט"
+
+msgid "Category"
+msgstr "קטגוריה"
+
+msgid "Technologies"
+msgstr "טכנולוגיות"
+
+msgid "Visit website"
+msgstr "מעבר לאתר"
+
+msgid "A closer look"
+msgstr "מבט מקרוב"
+
+msgid "Project Gallery"
+msgstr "גלריית הפרויקט"
+
+msgid "Enlarge image"
+msgstr "הגדלת התמונה"
+
+msgid "Want something similar?"
+msgstr "רוצים משהו דומה?"
+
+msgid "Let's create a digital solution tailored to your business."
+msgstr "בואו ניצור פתרון דיגיטלי המותאם במיוחד לעסק שלכם."
+
+msgid "Discuss your project"
+msgstr "בואו נדבר על הפרויקט שלכם"
+
+msgid "Project image"
+msgstr "תמונת הפרויקט"
+
+msgid "Explore websites, web applications and digital solutions developed by Dariia Studio."
+msgstr "גלו את האתרים, אפליקציות הווב והפתרונות הדיגיטליים שפותחו על ידי Dariia Studio."
+
+msgid "Selected work"
+msgstr "עבודות נבחרות"
+
+msgid "My Projects"
+msgstr "הפרויקטים שלי"
+
+msgid "Different businesses. Individual solutions."
+msgstr "עסקים שונים. פתרונות בהתאמה אישית."
+
+msgid "View project"
+msgstr "לצפייה בפרויקט"
+
+msgid "New projects are coming soon."
+msgstr "פרויקטים חדשים בקרוב."
+
+msgid "Your project could be next."
+msgstr "הפרויקט הבא יכול להיות שלכם."
+
+msgid "Let's create something unique for your business."
+msgstr "בואו ניצור משהו ייחודי לעסק שלכם."
+
+msgid "Start a project"
+msgstr "בואו נתחיל פרויקט"
+
+msgid "Professional website development, backend solutions, business automation, SEO and Google Business Profile services."
+msgstr "בניית אתרים מקצועית, פיתוח Backend, אוטומציה לעסקים, קידום אתרים SEO ושירותי Google Business Profile."
+
+msgid "What I do"
+msgstr "מה אני עושה"
+
+msgid "Digital Solutions"
+msgstr "פתרונות דיגיטליים"
+
+msgid "From simple websites to complex business systems. Digital solutions designed around your business."
+msgstr "מאתרים פשוטים ועד מערכות עסקיות מורכבות. פתרונות דיגיטליים המותאמים לצורכי העסק שלכם."
+
+msgid "New services are coming soon."
+msgstr "שירותים חדשים בקרוב."
+
+msgid "Have a project in mind?"
+msgstr "יש לכם רעיון לפרויקט?"
+
+msgid "Let's turn your ideas into digital solutions."
+msgstr "בואו נהפוך את הרעיונות שלכם לפתרונות דיגיטליים."
+
+msgid "Let's talk"
+msgstr "בואו נדבר"

@@ -1,0 +1,87 @@
+{% extends 'portfolio/base.html' %}
+{% load static i18n %}
+
+{% block title %}{% trans "Projects" %} | Dariia Studio{% endblock %}
+
+{% block meta_description %}{% trans "Explore websites, web applications and digital solutions developed by Dariia Studio." %}{% endblock %}
+
+{% block body_class %}projects-page{% endblock %}
+
+{% block content %}
+
+<section class="projects-section">
+
+    <div class="services-background" aria-hidden="true"></div>
+    <div class="services-overlay" aria-hidden="true"></div>
+
+    <div class="container projects-container">
+
+        <div class="section-heading">
+
+            <span class="section-eyebrow">{% trans "Selected work" %}</span>
+
+            <h1 class="section-title">{% trans "My Projects" %}</h1>
+
+            <p class="section-description">{% trans "Different businesses. Individual solutions." %}</p>
+
+        </div>
+
+        <div class="projects-grid">
+
+            {% for project in projects %}
+
+                <a href="{% url 'portfolio:project_detail' project.slug %}" class="project-card">
+
+                    <div class="project-image">
+
+                        {% if project.image %}
+                            <img src="{{ project.image.url }}" alt="{{ project.title }}" loading="lazy">
+                        {% else %}
+                            <div class="project-image-placeholder">
+                                <i class="bi bi-window"></i>
+                            </div>
+                        {% endif %}
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-category">{{ project.get_category_display }}</span>
+
+                        <h2 class="project-title">{{ project.title }}</h2>
+
+                        <p class="project-description">{{ project.short_description }}</p>
+
+                        {% if project.technologies %}
+                            <div class="project-technologies">{{ project.technologies }}</div>
+                        {% endif %}
+
+                        <span class="project-link">{% trans "View project" %}</span>
+
+                    </div>
+
+                </a>
+
+            {% empty %}
+
+                <p class="projects-empty">{% trans "New projects are coming soon." %}</p>
+
+            {% endfor %}
+
+        </div>
+
+        <div class="services-cta">
+
+            <h2>{% trans "Your project could be next." %}</h2>
+
+            <p>{% trans "Let's create something unique for your business." %}</p>
+
+            <a href="{% url 'portfolio:contact' %}" class="studio-button">{% trans "Start a project" %}</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

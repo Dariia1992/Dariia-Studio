@@ -104,6 +104,8 @@ class SiteSettings(models.Model):
     studio_name = models.CharField('Название студии', max_length=100, default='Dariia Studio')
     headline = models.CharField('Главный заголовок', max_length=200)
     tagline = models.CharField('Слоган', max_length=300, blank=True)
+    about_title = models.CharField('Заголовок страницы обо мне', max_length=200, blank=True)
+    about_subtitle = models.CharField('Подзаголовок страницы обо мне', max_length=200, blank=True)
     about = models.TextField('Обо мне')
     profile_image = models.ImageField('Фотография', upload_to='profile/', blank=True)
     email = models.EmailField('Email')

@@ -1,0 +1,135 @@
+{% extends 'portfolio/base.html' %}
+{% load static i18n %}
+
+{% block title %}{% trans "About" %} | Dariia Studio{% endblock %}
+
+{% block meta_description %}{% trans "Meet Dariia, an independent web and backend developer creating websites, digital solutions and business automation." %}{% endblock %}
+
+{% block body_class %}about-page{% endblock %}
+
+{% block content %}
+
+<section class="about-section">
+
+    <div class="services-background" aria-hidden="true"></div>
+    <div class="services-overlay" aria-hidden="true"></div>
+
+    <div class="container about-container">
+
+        <div class="about-grid">
+
+            <div class="about-photo">
+
+                {% if site_settings.profile_image %}
+                    <img src="{{ site_settings.profile_image.url }}" alt="Dariia" loading="eager">
+                {% else %}
+                    <div class="about-photo-placeholder">
+                        <i class="bi bi-person"></i>
+                    </div>
+                {% endif %}
+
+            </div>
+
+            <div class="about-content">
+
+                <span class="section-eyebrow">{% trans "Behind the code" %}</span>
+
+                <h1 class="section-title">{% trans "Hi, I'm Dariia." %}</h1>
+
+                <h2 class="about-subtitle">{% trans "Web & Backend Developer" %}</h2>
+
+                <div class="about-description">
+
+                    {% if site_settings.about %}
+                        {{ site_settings.about|linebreaks }}
+                    {% else %}
+                        <p>{% trans "I create digital solutions that combine design, technology and business logic." %}</p>
+                        <p>{% trans "My goal is to build websites and applications that are not only visually appealing but also reliable, functional and useful for your business." %}</p>
+                        <p>{% trans "From the first idea to the final line of code." %}</p>
+                    {% endif %}
+
+                </div>
+
+                <a href="{% url 'portfolio:projects' %}" class="studio-button">{% trans "Explore my projects" %}</a>
+
+            </div>
+
+        </div>
+
+        <div class="about-technologies">
+
+            <div class="section-heading">
+                <span class="section-eyebrow">{% trans "Tools of the trade" %}</span>
+                <h2>{% trans "My Technology Stack" %}</h2>
+            </div>
+
+            <div class="technology-grid">
+
+                <div class="technology-item">Python</div>
+                <div class="technology-item">Django</div>
+                <div class="technology-item">FastAPI</div>
+                <div class="technology-item">SQL</div>
+                <div class="technology-item">Docker</div>
+                <div class="technology-item">Git & GitHub</div>
+                <div class="technology-item">HTML5</div>
+                <div class="technology-item">CSS3</div>
+                <div class="technology-item">JavaScript</div>
+                <div class="technology-item">Bootstrap</div>
+                <div class="technology-item">REST API</div>
+
+            </div>
+
+        </div>
+
+        <div class="about-approach">
+
+            <div class="section-heading">
+                <span class="section-eyebrow">{% trans "How I work" %}</span>
+                <h2>{% trans "My Approach" %}</h2>
+            </div>
+
+            <div class="approach-grid">
+
+                <article class="approach-card">
+                    <i class="bi bi-lightbulb"></i>
+                    <h3>{% trans "Understand" %}</h3>
+                    <p>{% trans "Every project starts with understanding your business, goals and needs." %}</p>
+                </article>
+
+                <article class="approach-card">
+                    <i class="bi bi-bezier2"></i>
+                    <h3>{% trans "Design" %}</h3>
+                    <p>{% trans "Creating a clear structure and a visual identity that reflects your business." %}</p>
+                </article>
+
+                <article class="approach-card">
+                    <i class="bi bi-code-slash"></i>
+                    <h3>{% trans "Develop" %}</h3>
+                    <p>{% trans "Building reliable, responsive and functional digital solutions." %}</p>
+                </article>
+
+                <article class="approach-card">
+                    <i class="bi bi-rocket-takeoff"></i>
+                    <h3>{% trans "Launch" %}</h3>
+                    <p>{% trans "Testing, optimization and preparing your project for the real world." %}</p>
+                </article>
+
+            </div>
+
+        </div>
+
+        <div class="services-cta">
+
+            <h2>{% trans "From idea to reality." %}</h2>
+
+            <p>{% trans "Let's build something meaningful together." %}</p>
+
+            <a href="{% url 'portfolio:contact' %}" class="studio-button">{% trans "Let's work together" %}</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

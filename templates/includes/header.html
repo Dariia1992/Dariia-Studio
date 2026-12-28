@@ -1,45 +1,57 @@
-
-{% load i18n static %}
+{% load static i18n %}
 {% get_current_language as LANGUAGE_CODE %}
+{% with current_page=request.resolver_match.url_name %}
 
 <header class="site-header">
+
     <div class="container-fluid header-container">
 
-        <!-- Brand -->
         <a href="{% url 'portfolio:home' %}" class="site-brand">{{ site_settings.studio_name|default:"Dariia Studio" }}</a>
 
-        <!-- Navigation -->
-        {% if request.resolver_match.url_name != 'home' %}
+        {% if current_page != 'home' %}
+
             <nav class="site-navigation" id="siteNavigation" aria-label="{% trans 'Main navigation' %}">
-                <a href="{% url 'portfolio:home' %}">{% trans "Home" %}</a>
-                <a href="{% url 'portfolio:about' %}" class="{% if request.resolver_match.url_name == 'about' %}active{% endif %}">{% trans "About" %}</a>
-                <a href="{% url 'portfolio:services' %}" class="{% if request.resolver_match.url_name == 'services' %}active{% endif %}">{% trans "Services" %}</a>
-                <a href="{% url 'portfolio:projects' %}" class="{% if request.resolver_match.url_name == 'projects' or request.resolver_match.url_name == 'project_detail' %}active{% endif %}">{% trans "Projects" %}</a>
-                <a href="{% url 'portfolio:contact' %}" class="{% if request.resolver_match.url_name == 'contact' %}active{% endif %}">{% trans "Contact" %}</a>
+
+                <a href="{% url 'portfolio:about' %}" class="{% if current_page == 'about' %}active{% endif %}">{% trans "About" %}</a>
+
+                <a href="{% url 'portfolio:services' %}" class="{% if current_page == 'services' %}active{% endif %}">{% trans "Services" %}</a>
+
+                <a href="{% url 'portfolio:projects' %}" class="{% if current_page == 'projects' or current_page == 'project_detail' %}active{% endif %}">{% trans "Projects" %}</a>
+
+                <a href="{% url 'portfolio:contact' %}" class="{% if current_page == 'contact' %}active{% endif %}">{% trans "Contact" %}</a>
+
             </nav>
+
         {% endif %}
 
-        <!-- Header Actions -->
         <div class="header-actions">
 
-            <!-- Language Switcher -->
             <form action="{% url 'set_language' %}" method="post" class="language-switcher">
+
                 {% csrf_token %}
+
                 <input type="hidden" name="next" value="{{ request.get_full_path }}">
 
                 <button type="submit" name="language" value="en" class="{% if LANGUAGE_CODE == 'en' %}active{% endif %}" aria-label="English">EN</button>
+
                 <button type="submit" name="language" value="ru" class="{% if LANGUAGE_CODE == 'ru' %}active{% endif %}" aria-label="Русский">RU</button>
+
                 <button type="submit" name="language" value="he" class="{% if LANGUAGE_CODE == 'he' %}active{% endif %}" aria-label="עברית">HE</button>
+
             </form>
 
-            <!-- Mobile Menu -->
-            {% if request.resolver_match.url_name != 'home' %}
-                <button type="button" class="mobile-menu-toggle" aria-label="{% trans 'Open menu' %}" aria-expanded="false" aria-controls="siteNavigation">
+            {% if current_page != 'home' %}
+
+                <button type="button" class="mobile-menu-toggle" aria-label="{% trans 'Toggle menu' %}" aria-expanded="false" aria-controls="siteNavigation">
                     <i class="bi bi-list"></i>
                 </button>
+
             {% endif %}
 
         </div>
 
     </div>
+
 </header>
+
+{% endwith %}

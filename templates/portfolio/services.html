@@ -1,0 +1,69 @@
+{% extends 'portfolio/base.html' %}
+{% load static i18n %}
+
+{% block title %}{% trans "Services" %} | Dariia Studio{% endblock %}
+
+{% block meta_description %}{% trans "Professional website development, backend solutions, business automation, SEO and Google Business Profile services." %}{% endblock %}
+
+{% block body_class %}services-page{% endblock %}
+
+{% block content %}
+
+<section class="services-section">
+
+    <div class="services-background" aria-hidden="true"></div>
+    <div class="services-overlay" aria-hidden="true"></div>
+
+    <div class="container services-container">
+
+        <div class="section-heading">
+            <span class="section-eyebrow">{% trans "What I do" %}</span>
+            <h1 class="section-title">{% trans "Digital Solutions" %}</h1>
+            <p class="section-description">{% trans "From simple websites to complex business systems. Digital solutions designed around your business." %}</p>
+        </div>
+
+        <div class="services-grid">
+
+            {% for service in services %}
+
+                <article class="service-card">
+
+                    <div class="service-icon">
+                        <i class="bi {{ service.icon|default:'bi-code-slash' }}" aria-hidden="true"></i>
+                    </div>
+
+                    <h2 class="service-title">{{ service.title }}</h2>
+
+                    <p class="service-description">{{ service.description }}</p>
+
+                    <a href="{% url 'portfolio:contact' %}" class="service-link">
+                        {% trans "Discuss your project" %}
+                    </a>
+
+                </article>
+
+            {% empty %}
+
+                <p class="services-empty">{% trans "New services are coming soon." %}</p>
+
+            {% endfor %}
+
+        </div>
+
+        <div class="services-cta">
+
+            <h2>{% trans "Have a project in mind?" %}</h2>
+
+            <p>{% trans "Let's turn your ideas into digital solutions." %}</p>
+
+            <a href="{% url 'portfolio:contact' %}" class="studio-button">
+                {% trans "Let's talk" %}
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

@@ -1,6 +1,3 @@
-
-
-# Register your models here.
 from django.contrib import admin
 from django.utils.html import format_html
 from unfold.admin import ModelAdmin, TabularInline
@@ -56,26 +53,12 @@ class ProjectAdmin(ModelAdmin, TabbedTranslationAdmin):
     save_on_top = True
 
     fieldsets = (
-        ('Основная информация', {
-            'fields': ('title', 'slug', 'category', 'short_description', 'description'),
-        }),
-        ('Изображения', {
-            'fields': ('image', 'preview'),
-        }),
-        ('Технологии и ссылки', {
-            'fields': ('technologies', 'website_url', 'github_url'),
-        }),
-        ('SEO', {
-            'fields': ('seo_title', 'seo_description'),
-            'classes': ('collapse',),
-        }),
-        ('Публикация', {
-            'fields': ('is_published', 'is_featured', 'order'),
-        }),
-        ('Системная информация', {
-            'fields': ('created_at', 'updated_at'),
-            'classes': ('collapse',),
-        }),
+        ('Основная информация', {'fields': ('title', 'slug', 'category', 'short_description', 'description')}),
+        ('Изображения', {'fields': ('image', 'preview')}),
+        ('Технологии и ссылки', {'fields': ('technologies', 'website_url', 'github_url')}),
+        ('SEO', {'fields': ('seo_title', 'seo_description'), 'classes': ('collapse',)}),
+        ('Публикация', {'fields': ('is_published', 'is_featured', 'order')}),
+        ('Системная информация', {'fields': ('created_at', 'updated_at'), 'classes': ('collapse',)}),
     )
 
     @admin.display(description='Обложка')
@@ -114,29 +97,13 @@ class ContactRequestAdmin(ExportMixin, ModelAdmin):
     actions = ('mark_as_read', 'mark_as_contacted', 'mark_as_completed')
 
     fieldsets = (
-        ('Контактные данные', {
-            'fields': ('name', 'email', 'phone'),
-        }),
-        ('Информация о проекте', {
-            'fields': ('service', 'message', 'budget'),
-        }),
-        ('Управление заявкой', {
-            'fields': ('status', 'is_read', 'notes'),
-        }),
-        ('Системная информация', {
-            'fields': ('created_at', 'updated_at'),
-            'classes': ('collapse',),
-        }),
+        ('Контактные данные', {'fields': ('name', 'email', 'phone')}),
+        ('Информация о проекте', {'fields': ('service', 'message', 'budget')}),
+        ('Управление заявкой', {'fields': ('status', 'is_read', 'notes')}),
+        ('Системная информация', {'fields': ('created_at', 'updated_at'), 'classes': ('collapse',)}),
     )
 
-    @display(description='Статус', ordering='status', label={
-        'new': 'info',
-        'contacted': 'warning',
-        'discussion': 'warning',
-        'in_progress': 'info',
-        'completed': 'success',
-        'rejected': 'danger',
-    })
+    @display(description='Статус', ordering='status', label={'new': 'info', 'contacted': 'warning', 'discussion': 'warning', 'in_progress': 'info', 'completed': 'success', 'rejected': 'danger'})
     def status_badge(self, obj):
         return obj.status, obj.get_status_display()
 
@@ -164,18 +131,11 @@ class SiteSettingsAdmin(ModelAdmin, TabbedTranslationAdmin):
     save_on_top = True
 
     fieldsets = (
-        ('Информация о студии', {
-            'fields': ('studio_name', 'headline', 'tagline', 'about', 'profile_image'),
-        }),
-        ('Контакты', {
-            'fields': ('email', 'phone', 'whatsapp'),
-        }),
-        ('Социальные сети', {
-            'fields': ('instagram', 'facebook', 'linkedin', 'github'),
-        }),
-        ('SEO', {
-            'fields': ('seo_title', 'seo_description'),
-        }),
+        ('Информация о студии', {'fields': ('studio_name', 'headline', 'tagline')}),
+        ('Обо мне', {'fields': ('about_title', 'about_subtitle', 'about', 'profile_image')}),
+        ('Контакты', {'fields': ('email', 'phone', 'whatsapp')}),
+        ('Социальные сети', {'fields': ('instagram', 'facebook', 'linkedin', 'github')}),
+        ('SEO', {'fields': ('seo_title', 'seo_description')}),
     )
 
     def has_add_permission(self, request):

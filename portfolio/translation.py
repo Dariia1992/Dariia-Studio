@@ -1,4 +1,4 @@
-from modeltranslation.translator import TranslationOptions, register
+from modeltranslation.translator import register, TranslationOptions
 from .models import Service, Project, ProjectImage, SiteSettings
 
 
@@ -19,4 +19,4 @@ class ProjectImageTranslationOptions(TranslationOptions):
 
 @register(SiteSettings)
 class SiteSettingsTranslationOptions(TranslationOptions):
-    fields = ('headline', 'tagline', 'about', 'seo_title', 'seo_description')
+    fields = ('headline', 'tagline', 'about_title', 'about_subtitle', 'about', 'seo_title', 'seo_description')

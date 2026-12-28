@@ -1,4 +1,3 @@
-
 {% load i18n %}
 
 <footer class="site-footer {% if request.resolver_match.url_name == 'home' %}footer-minimal{% endif %}">
@@ -33,8 +32,12 @@
                 <a href="{{ site_settings.whatsapp }}" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
             {% endif %}
 
+            {% if site_settings.phone %}
+                <a href="tel:{{ site_settings.phone }}" aria-label="{% trans 'Phone' %}"><i class="bi bi-telephone"></i></a>
+            {% endif %}
+
             {% if site_settings.email %}
-                <a href="mailto:{{ site_settings.email }}" aria-label="Email"><i class="bi bi-envelope"></i></a>
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to={{ site_settings.email|urlencode }}" target="_blank" rel="noopener noreferrer" aria-label="Email"><i class="bi bi-envelope"></i></a>
             {% endif %}
 
         </div>

@@ -1,4 +1,3 @@
-
 {% extends 'portfolio/base.html' %}
 {% load static i18n %}
 
@@ -8,11 +7,9 @@
 
 <section class="home-hero">
 
-    <!-- Background -->
     <div class="home-background" aria-hidden="true"></div>
     <div class="home-overlay" aria-hidden="true"></div>
 
-    <!-- Content -->
     <div class="home-content">
 
         <div class="home-intro">
@@ -21,17 +18,20 @@
 
             <h1 class="home-title">{{ site_settings.studio_name|default:"Dariia Studio" }}</h1>
 
+            <h2 class="home-subtitle">{% trans "Websites of Any Complexity" %}</h2>
+
             <p class="home-description">
+
                 {% if site_settings.headline %}
                     {{ site_settings.headline }}
                 {% else %}
-                    {% trans "Web development, backend solutions and business automation." %}
+                    {% trans "From landing pages to online stores and complex web applications. Development, automation and digital solutions for your business." %}
                 {% endif %}
+
             </p>
 
         </div>
 
-        <!-- Navigation -->
         <nav class="home-navigation" aria-label="{% trans 'Main navigation' %}">
 
             <a href="{% url 'portfolio:about' %}" class="home-nav-link">{% trans "About" %}</a>
