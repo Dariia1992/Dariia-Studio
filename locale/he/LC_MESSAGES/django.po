@@ -1,11 +1,15 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Dariia Studio 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-28 12:10+0200\n"
 "Language: he\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : (n == 2) ? 1 : 2;\n"
+
+# ==================== FORMS ====================
 
 msgid "I agree to the Privacy Policy"
 msgstr "אני מסכים/ה למדיניות הפרטיות"
@@ -43,6 +47,8 @@ msgstr "יש להזין כתובת דואר אלקטרוני או מספר טל�
 msgid "Thank you! Your request has been sent successfully."
 msgstr "תודה! הפנייה שלכם נשלחה בהצלחה."
 
+# ==================== HEADER AND FOOTER ====================
+
 msgid "All rights reserved."
 msgstr "כל הזכויות שמורות."
 
@@ -52,8 +58,8 @@ msgstr "מדיניות פרטיות"
 msgid "Main navigation"
 msgstr "תפריט ניווט ראשי"
 
-msgid "About"
-msgstr "אודות"
+msgid "The Studio"
+msgstr "הסטודיו"
 
 msgid "Services"
 msgstr "שירותים"
@@ -67,77 +73,47 @@ msgstr "יצירת קשר"
 msgid "Toggle menu"
 msgstr "פתיחה וסגירה של התפריט"
 
-msgid "Meet Dariia, an independent web and backend developer creating websites, digital solutions and business automation."
-msgstr "הכירו את דריה, מפתחת אתרים ו-Backend עצמאית המתמחה בבניית אתרים, פתרונות דיגיטליים ואוטומציה לעסקים."
-
-msgid "Behind the code"
-msgstr "מאחורי הקוד"
-
-msgid "Hi, I'm Dariia."
-msgstr "היי, אני דריה."
-
-msgid "Web & Backend Developer"
-msgstr "מפתחת אתרים ו-Backend"
-
-msgid "I create digital solutions that combine design, technology and business logic."
-msgstr "אני יוצרת פתרונות דיגיטליים המשלבים עיצוב, טכנולוגיה ולוגיקה עסקית."
-
-msgid "My goal is to build websites and applications that are not only visually appealing but also reliable, functional and useful for your business."
-msgstr "המטרה שלי היא לפתח אתרים ואפליקציות שלא רק נראים מצוין, אלא גם אמינים, פונקציונליים ומעניקים ערך אמיתי לעסק שלכם."
-
-msgid "From the first idea to the final line of code."
-msgstr "מהרעיון הראשון ועד לשורת הקוד האחרונה."
-
-msgid "Explore my projects"
-msgstr "לצפייה בפרויקטים שלי"
-
-msgid "Tools of the trade"
-msgstr "הכלים שלי"
-
-msgid "My Technology Stack"
-msgstr "הטכנולוגיות שלי"
-
-msgid "How I work"
-msgstr "איך אני עובדת"
-
-msgid "My Approach"
-msgstr "שיטת העבודה שלי"
-
-msgid "Understand"
-msgstr "אפיון והבנה"
-
-msgid "Every project starts with understanding your business, goals and needs."
-msgstr "כל פרויקט מתחיל בהבנת העסק שלכם, המטרות והצרכים שלכם."
-
-msgid "Design"
-msgstr "עיצוב"
-
-msgid "Creating a clear structure and a visual identity that reflects your business."
-msgstr "יצירת מבנה ברור וזהות חזותית המשקפת את העסק שלכם."
-
-msgid "Develop"
-msgstr "פיתוח"
-
-msgid "Building reliable, responsive and functional digital solutions."
-msgstr "פיתוח פתרונות דיגיטליים אמינים, פונקציונליים ומותאמים לכל סוגי המסכים."
-
-msgid "Launch"
-msgstr "השקה"
-
-msgid "Testing, optimization and preparing your project for the real world."
-msgstr "בדיקות, אופטימיזציה והכנת הפרויקט שלכם להשקה."
-
-msgid "From idea to reality."
-msgstr "מרעיון למציאות."
-
-msgid "Let's build something meaningful together."
-msgstr "בואו ניצור יחד משהו בעל משמעות."
-
-msgid "Let's work together"
-msgstr "בואו נעבוד יחד"
-
 msgid "Close"
 msgstr "סגירה"
+
+# ==================== HOME ====================
+
+msgid "Independent Digital Studio"
+msgstr "סטודיו דיגיטלי עצמאי"
+
+msgid "Websites of Any Complexity"
+msgstr "בניית אתרים בכל רמת מורכבות"
+
+msgid "From landing pages to online stores and complex web applications. Development, automation and digital solutions for your business."
+msgstr "מדפי נחיתה ועד חנויות אונליין ואפליקציות ווב מורכבות. פיתוח, אוטומציה ופתרונות דיגיטליים לעסק שלכם."
+
+# ==================== THE STUDIO ====================
+
+msgid "Dariia Studio is an independent digital studio specializing in web development, digital solutions and business automation."
+msgstr "Dariia Studio הוא סטודיו דיגיטלי עצמאי המתמחה בפיתוח אתרים, פתרונות דיגיטליים ואוטומציה לעסקים."
+
+msgid "Beyond the ordinary."
+msgstr "מעבר לשגרה."
+
+msgid "Dariia Studio is an independent digital studio where design meets technology."
+msgstr "Dariia Studio הוא סטודיו דיגיטלי עצמאי שבו עיצוב פוגש טכנולוגיה."
+
+msgid "I create websites, web applications and automation solutions that combine aesthetics, thoughtful architecture and real business value."
+msgstr "אני יוצרת אתרים, אפליקציות ווב ופתרונות אוטומציה המשלבים אסתטיקה, ארכיטקטורה מתוכננת היטב וערך עסקי אמיתי."
+
+msgid "Designed with purpose. Built with logic."
+msgstr "עיצוב עם משמעות. פיתוח עם היגיון."
+
+msgid "Dariia Studio"
+msgstr "Dariia Studio"
+
+msgid "Tech Stack"
+msgstr "הטכנולוגיות שלי"
+
+msgid "Explore Projects"
+msgstr "לצפייה בפרויקטים"
+
+# ==================== CONTACT ====================
 
 msgid "Contact Dariia Studio to discuss your website, web application or business automation project."
 msgstr "צרו קשר עם Dariia Studio כדי לדבר על בניית אתר, פיתוח אפליקציית ווב או אוטומציה לעסק שלכם."
@@ -178,14 +154,7 @@ msgstr "אני מסכים/ה ל"
 msgid "Send request"
 msgstr "שליחת פנייה"
 
-msgid "Independent Digital Studio"
-msgstr "סטודיו דיגיטלי עצמאי"
-
-msgid "Websites of Any Complexity"
-msgstr "בניית אתרים בכל רמת מורכבות"
-
-msgid "From landing pages to online stores and complex web applications. Development, automation and digital solutions for your business."
-msgstr "מדפי נחיתה ועד חנויות אונליין ואפליקציות ווב מורכבות. פיתוח, אוטומציה ופתרונות דיגיטליים לעסק שלכם."
+# ==================== PRIVACY POLICY ====================
 
 msgid "Learn how Dariia Studio collects, uses and protects your personal information."
 msgstr "מידע על האופן שבו Dariia Studio אוספת, משתמשת ומגינה על המידע האישי שלכם."
@@ -262,6 +231,8 @@ msgstr "לשאלות בנוגע למדיניות פרטיות זו או למיד
 msgid "Back to homepage"
 msgstr "חזרה לדף הבית"
 
+# ==================== PROJECT DETAIL ====================
+
 msgid "All projects"
 msgstr "כל הפרויקטים"
 
@@ -304,6 +275,8 @@ msgstr "בואו נדבר על הפרויקט שלכם"
 msgid "Project image"
 msgstr "תמונת הפרויקט"
 
+# ==================== PROJECTS ====================
+
 msgid "Explore websites, web applications and digital solutions developed by Dariia Studio."
 msgstr "גלו את האתרים, אפליקציות הווב והפתרונות הדיגיטליים שפותחו על ידי Dariia Studio."
 
@@ -330,6 +303,8 @@ msgstr "בואו ניצור משהו ייחודי לעסק שלכם."
 
 msgid "Start a project"
 msgstr "בואו נתחיל פרויקט"
+
+# ==================== SERVICES ====================
 
 msgid "Professional website development, backend solutions, business automation, SEO and Google Business Profile services."
 msgstr "בניית אתרים מקצועית, פיתוח Backend, אוטומציה לעסקים, קידום אתרים SEO ושירותי Google Business Profile."
