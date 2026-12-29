@@ -6,7 +6,7 @@
 
     <div class="container-fluid header-container">
 
-        <a href="{% url 'portfolio:home' %}" class="site-brand">{{ site_settings.studio_name|default:"Dariia Studio" }}</a>
+        <a href="{% url 'portfolio:home' %}" class="site-brand" data-developer-trigger>{{ site_settings.studio_name|default:"Dariia Studio" }}</a>
 
         {% if current_page != 'home' %}
 

@@ -1,6 +1,19 @@
 {% load i18n %}
 
 <footer class="site-footer {% if request.resolver_match.url_name == 'home' %}footer-minimal{% endif %}">
+
+    <!-- Designer Signature -->
+    <div class="footer-signature">
+
+        <button type="button" class="signature-name" data-developer-trigger aria-label="Dariia" lang="en" dir="ltr">Dariia</button>
+
+        <div class="signature-tagline">
+            <span>{% trans "Designed with purpose." %}</span>
+            <span>{% trans "Built with logic." %}</span>
+        </div>
+
+    </div>
+
     <div class="container-fluid footer-container">
 
         <!-- Copyright -->
@@ -48,4 +61,5 @@
         </div>
 
     </div>
+
 </footer>

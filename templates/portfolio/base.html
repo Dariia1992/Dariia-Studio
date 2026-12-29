@@ -1,4 +1,3 @@
-
 {% load static i18n %}
 {% get_current_language as LANGUAGE_CODE %}
 {% get_current_language_bidi as LANGUAGE_BIDI %}
@@ -21,7 +20,7 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Allura&family=Heebo:wght@300;400;500;600;700&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Bootstrap -->
     {% if LANGUAGE_BIDI %}
@@ -34,7 +33,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
 
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}?v=5">
 
     {% block extra_css %}{% endblock %}
 </head>
@@ -62,11 +61,115 @@
 
     {% include 'includes/footer.html' %}
 
+    <!-- Secret Developer Mode -->
+    <dialog class="developer-modal" id="developerModal" dir="ltr" lang="en" aria-labelledby="developerTitle">
+
+        <div class="developer-terminal">
+
+            <div class="developer-terminal-header">
+
+                <div class="terminal-dots" aria-hidden="true">
+                    <span class="terminal-dot terminal-dot-red"></span>
+                    <span class="terminal-dot terminal-dot-yellow"></span>
+                    <span class="terminal-dot terminal-dot-green"></span>
+                </div>
+
+                <span class="terminal-title" id="developerTitle">dariia@studio:~</span>
+
+                <button type="button" class="developer-close" id="developerClose" aria-label="Close" autofocus>
+                    <i class="bi bi-x-lg" aria-hidden="true"></i>
+                </button>
+
+            </div>
+
+            <div class="developer-terminal-body">
+
+                <div class="terminal-status">
+                    <p class="terminal-line terminal-success">&gt; Developer mode activated.</p>
+                    <p class="terminal-line">&gt; Access granted.</p>
+                </div>
+
+                <div class="terminal-principle">
+                    <h2>DRY.</h2>
+                    <p>Don't Repeat Yourself.</p>
+                    <span>Except when ordering coffee.</span>
+                </div>
+
+                <div class="terminal-code">
+                    <pre><code><span class="code-keyword">while</span> coffee:
+    code()
+    debug()
+    improve()</code></pre>
+                </div>
+
+                <div class="terminal-stack">
+                    <p>&gt; Stack loaded successfully.</p>
+
+                    <div class="terminal-technologies">
+                        <span>Python</span>
+                        <span>Django</span>
+                        <span>FastAPI</span>
+                        <span>SQL</span>
+                        <span>Docker</span>
+                        <span>REST API</span>
+                        <span>Git</span>
+                    </div>
+                </div>
+
+                <p class="terminal-result">
+                    200 OK — Developer found.
+                    <span class="terminal-cursor" aria-hidden="true"></span>
+                </p>
+
+                <!-- Secret Easter Egg -->
+                <div class="terminal-easter-egg" id="terminalEasterEgg">
+
+                    <button type="button" class="terminal-secret-button" id="terminalSecretButton" aria-controls="terminalSecretContent" aria-expanded="false">
+                        <i class="bi bi-terminal" aria-hidden="true"></i>
+                        <span id="terminalSecretLabel">&gt; Do not click here.</span>
+                        <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                    </button>
+
+                    <div class="terminal-secret-content" id="terminalSecretContent" hidden>
+
+                        <div class="terminal-secret-status">
+                            <i class="bi bi-bug" aria-hidden="true"></i>
+                            <span>Unexpected feature detected.</span>
+                        </div>
+
+                        <figure class="terminal-secret-figure">
+                            <img id="terminalSecretImage" class="terminal-secret-image" width="640" height="640" alt="">
+                            <figcaption class="terminal-secret-caption" id="terminalSecretCaption" aria-live="polite"></figcaption>
+                        </figure>
+
+                    </div>
+
+                    <!-- Easter Egg Data -->
+                    <div id="terminalSecretData" hidden>
+
+                        <span data-image="{% static 'images/easter-eggs/duck.webp' %}" data-caption="Senior Developer. Zero lines of code." data-alt="Rubber duck working at a computer"></span>
+
+                        <span data-image="{% static 'images/easter-eggs/skeleton.webp' %}" data-caption="Still waiting for Docker build..." data-alt="Skeleton waiting for Docker build"></span>
+
+                        <span data-image="{% static 'images/easter-eggs/owl.webp' %}" data-caption="Sleep is a deprecated feature." data-alt="Tired owl programming at night"></span>
+
+                        <span data-image="{% static 'images/easter-eggs/cat.webp' %}" data-caption="It worked before I touched it." data-alt="Surprised cat in front of a computer"></span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </dialog>
+
     <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
     <!-- Custom JS -->
-    <script src="{% static 'js/main.js' %}"></script>
+    <script src="{% static 'js/main.js' %}?v=5"></script>
 
     {% block extra_js %}{% endblock %}
 

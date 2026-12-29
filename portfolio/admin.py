@@ -74,7 +74,7 @@ class ContactRequestResource(resources.ModelResource):
 
     class Meta:
         model = ContactRequest
-        fields = ('id', 'name', 'email', 'phone', 'service__title', 'message', 'status', 'budget', 'notes', 'created_at')
+        fields = ('id', 'phone', 'email', 'name', 'service__title', 'message', 'status', 'budget', 'notes', 'created_at')
         export_order = fields
 
 
@@ -85,21 +85,24 @@ class ContactRequestAdmin(ExportMixin, ModelAdmin):
     resource_classes = [ContactRequestResource]
     export_form_class = ExportForm
 
-    list_display = ('name', 'phone', 'email', 'service', 'status_badge', 'budget', 'is_read', 'created_at')
+    list_display = ('id', 'phone', 'email', 'name', 'status_badge', 'budget', 'is_read', 'created_at')
+    list_display_links = ('id', 'phone', 'email')
     list_filter = ('status', 'is_read', 'service', 'created_at')
     list_editable = ('is_read',)
-    search_fields = ('name', 'phone', 'email', 'message')
+    search_fields = ('name', 'phone', 'email', 'message', 'notes')
     readonly_fields = ('created_at', 'updated_at')
     list_select_related = ('service',)
     date_hierarchy = 'created_at'
+    ordering = ('-created_at',)
     list_per_page = 25
     save_on_top = True
+    empty_value_display = 'Не указано'
     actions = ('mark_as_read', 'mark_as_contacted', 'mark_as_completed')
 
     fieldsets = (
-        ('Контактные данные', {'fields': ('name', 'email', 'phone')}),
-        ('Информация о проекте', {'fields': ('service', 'message', 'budget')}),
+        ('Контактные данные', {'fields': ('phone', 'email', 'name')}),
         ('Управление заявкой', {'fields': ('status', 'is_read', 'notes')}),
+        ('Информация о проекте', {'fields': ('service', 'message', 'budget')}),
         ('Системная информация', {'fields': ('created_at', 'updated_at'), 'classes': ('collapse',)}),
     )
 

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Dariia Studio 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-28 12:10+0200\n"
+"POT-Creation-Date: 2026-12-30 01:18+0200\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -14,32 +14,17 @@ msgstr ""
 msgid "I agree to the Privacy Policy"
 msgstr "Я принимаю политику конфиденциальности"
 
-msgid "Your name"
-msgstr "Ваше имя"
+msgid "Phone"
+msgstr "Телефон"
 
 msgid "Email"
 msgstr "Электронная почта"
 
-msgid "Phone"
-msgstr "Телефон"
-
-msgid "Service"
-msgstr "Услуга"
-
-msgid "Estimated budget (ILS)"
-msgstr "Примерный бюджет (₪)"
-
-msgid "Tell me about your project"
-msgstr "Расскажите о вашем проекте"
-
-msgid "Describe your project"
-msgstr "Опишите ваш проект"
-
-msgid "Select a service"
-msgstr "Выберите услугу"
-
 msgid "Invalid submission."
 msgstr "Ошибка отправки формы."
+
+msgid "Please enter a valid phone number."
+msgstr "Введите корректный номер телефона."
 
 msgid "Please provide your email or phone number."
 msgstr "Укажите электронную почту или номер телефона."
@@ -47,7 +32,33 @@ msgstr "Укажите электронную почту или номер те�
 msgid "Thank you! Your request has been sent successfully."
 msgstr "Спасибо! Ваша заявка успешно отправлена."
 
+# ==================== PROJECT CATEGORIES ====================
+
+msgid "Landing Page"
+msgstr "Лендинг"
+
+msgid "Corporate Website"
+msgstr "Корпоративный сайт"
+
+msgid "E-commerce"
+msgstr "Интернет-магазин"
+
+msgid "Web Application"
+msgstr "Веб-приложение"
+
+msgid "Automation"
+msgstr "Автоматизация"
+
+msgid "Other"
+msgstr "Другое"
+
 # ==================== HEADER AND FOOTER ====================
+
+msgid "Designed with purpose."
+msgstr "Дизайн со смыслом."
+
+msgid "Built with logic."
+msgstr "Разработка с логикой."
 
 msgid "All rights reserved."
 msgstr "Все права защищены."
@@ -81,30 +92,34 @@ msgstr "Закрыть"
 msgid "Independent Digital Studio"
 msgstr "Независимая цифровая студия"
 
+msgid "Dariia Studio"
+msgstr "Dariia Studio"
+
 msgid "Websites of Any Complexity"
 msgstr "Сайты любой сложности"
 
-msgid "From landing pages to online stores and complex web applications. Development, automation and digital solutions for your business."
-msgstr "От лендингов до интернет-магазинов и сложных веб-приложений. Разработка, автоматизация и цифровые решения для вашего бизнеса."
+msgid "Websites, web applications and digital solutions for your business."
+msgstr "Сайты, веб-приложения и цифровые решения для вашего бизнеса."
+
+msgid "Discuss your project"
+msgstr "Обсудить проект"
 
 # ==================== THE STUDIO ====================
 
 msgid "Dariia Studio is an independent digital studio specializing in web development, digital solutions and business automation."
-msgstr "Dariia Studio - независимая цифровая студия, специализирующаяся на веб-разработке, цифровых решениях и автоматизации бизнеса."
+msgstr "Dariia Studio. Независимая цифровая студия, специализирующаяся на веб-разработке, цифровых решениях и автоматизации бизнеса."
 
 msgid "Beyond the ordinary."
 msgstr "За пределами привычного."
 
 msgid "Dariia Studio is an independent digital studio where design meets technology."
-msgstr "Dariia Studio Независимая цифровая студия, где дизайн встречается с технологиями."
+msgstr "Dariia Studio. Независимая цифровая студия, где дизайн встречается с технологиями."
+
 msgid "I create websites, web applications and automation solutions that combine aesthetics, thoughtful architecture and real business value."
 msgstr "Я создаю сайты, веб-приложения и решения для автоматизации, объединяющие эстетику, продуманную архитектуру и реальную пользу для бизнеса."
 
 msgid "Designed with purpose. Built with logic."
 msgstr "Дизайн со смыслом. Разработка с логикой."
-
-msgid "Dariia Studio"
-msgstr "Dariia Studio"
 
 msgid "Tech Stack"
 msgstr "Стек технологий"
@@ -117,118 +132,78 @@ msgstr "Посмотреть проекты"
 msgid "Contact Dariia Studio to discuss your website, web application or business automation project."
 msgstr "Свяжитесь с Dariia Studio, чтобы обсудить разработку сайта, веб-приложения или автоматизацию бизнеса."
 
-msgid "Get in touch"
-msgstr "На связи"
-
 msgid "Let's Talk"
 msgstr "Давайте обсудим"
-
-msgid "Every great project starts with a conversation."
-msgstr "Каждый большой проект начинается с разговора."
-
-msgid "Start something new"
-msgstr "Начните что-то новое"
 
 msgid "Have an idea?"
 msgstr "Есть идея?"
 
-msgid "Whether you need a website, an online store, a custom web application or business automation, let's discuss how I can help bring your ideas to life."
-msgstr "Нужен сайт, интернет-магазин, индивидуальное веб-приложение или автоматизация бизнеса? Давайте обсудим, как воплотить ваши идеи в жизнь."
-
-msgid "Start a conversation"
-msgstr "Начать диалог"
-
-msgid "Location"
-msgstr "Местоположение"
+msgid "Tell me about your project. I'll help you find the right solution and bring it to life."
+msgstr "Расскажите о своём проекте. Я помогу найти подходящее решение и воплотить вашу идею в жизнь."
 
 msgid "Israel · Available worldwide"
 msgstr "Израиль · Работаю по всему миру"
 
-msgid "Fill out the form and I will get back to you."
-msgstr "Заполните форму, и я свяжусь с вами."
+msgid "Your next project starts here."
+msgstr "Ваш следующий проект начинается здесь."
+
+msgid "Leave your phone number or email and I'll get back to you."
+msgstr "Оставьте телефон или email, и я свяжусь с вами."
 
 msgid "I agree to the"
 msgstr "Я принимаю условия документа:"
 
-msgid "Send request"
-msgstr "Отправить заявку"
+# ==================== SERVICES ====================
 
-# ==================== PRIVACY POLICY ====================
+msgid "Professional website development, backend solutions, business automation, SEO and Google Business Profile services."
+msgstr "Профессиональная разработка сайтов, backend-решения, автоматизация бизнеса, SEO и Google Business Profile."
 
-msgid "Learn how Dariia Studio collects, uses and protects your personal information."
-msgstr "Узнайте, как Dariia Studio собирает, использует и защищает ваши персональные данные."
+msgid "What I do"
+msgstr "Чем я занимаюсь"
 
-msgid "Legal information"
-msgstr "Правовая информация"
+msgid "Digital Solutions"
+msgstr "Цифровые решения"
 
-msgid "Your privacy matters."
-msgstr "Ваша конфиденциальность важна."
+msgid "From simple websites to complex business systems. Digital solutions designed around your business."
+msgstr "От простых сайтов до сложных бизнес-систем. Цифровые решения с учётом потребностей вашего бизнеса."
 
-msgid "1. Introduction"
-msgstr "1. Введение"
+msgid "New services are coming soon."
+msgstr "Скоро появятся новые услуги."
 
-msgid "Dariia Studio respects your privacy. This policy explains how personal information submitted through this website is collected, used and protected."
-msgstr "Dariia Studio уважает вашу конфиденциальность. Настоящая политика объясняет, как собираются, используются и защищаются персональные данные, предоставленные через этот сайт."
+msgid "Have a project in mind?"
+msgstr "Есть идея для проекта?"
 
-msgid "2. Information We Collect"
-msgstr "2. Какие данные мы собираем"
+msgid "Let's turn your ideas into digital solutions."
+msgstr "Давайте превратим ваши идеи в цифровые решения."
 
-msgid "When you submit a contact request, we may collect your name, email address, phone number, selected service, estimated budget and project description."
-msgstr "При отправке заявки мы можем собирать ваше имя, адрес электронной почты, номер телефона, выбранную услугу, примерный бюджет и описание проекта."
+msgid "Let's talk"
+msgstr "Давайте обсудим"
 
-msgid "Providing this information is voluntary. However, without sufficient contact information, we may be unable to respond to your request."
-msgstr "Предоставление этих данных является добровольным. Однако без достаточной контактной информации мы можем не иметь возможности ответить на вашу заявку."
+# ==================== PROJECTS ====================
 
-msgid "3. How We Use Your Information"
-msgstr "3. Как мы используем ваши данные"
+msgid "Explore websites, web applications and digital solutions developed by Dariia Studio."
+msgstr "Познакомьтесь с сайтами, веб-приложениями и цифровыми решениями, разработанными Dariia Studio."
 
-msgid "Your information is used to respond to inquiries, discuss potential projects, prepare proposals, manage client communication and provide requested services."
-msgstr "Ваши данные используются для ответов на запросы, обсуждения потенциальных проектов, подготовки предложений, общения с клиентами и предоставления запрошенных услуг."
+msgid "My Projects"
+msgstr "Мои проекты"
 
-msgid "4. Data Storage and Security"
-msgstr "4. Хранение и безопасность данных"
+msgid "Different businesses. Individual solutions."
+msgstr "Разный бизнес. Индивидуальные решения."
 
-msgid "Personal information is stored in our internal systems. We take reasonable technical and organizational measures to protect it against unauthorized access, disclosure or loss."
-msgstr "Персональные данные хранятся в наших внутренних системах. Мы принимаем разумные технические и организационные меры для их защиты от несанкционированного доступа, раскрытия или утраты."
+msgid "View project"
+msgstr "Посмотреть проект"
 
-msgid "5. Third-Party Services"
-msgstr "5. Сторонние сервисы"
+msgid "New projects are coming soon."
+msgstr "Скоро появятся новые проекты."
 
-msgid "We do not sell personal information. Information may be processed by hosting, email and other service providers necessary to operate the website and respond to requests, or disclosed where required by law."
-msgstr "Мы не продаём персональные данные. Данные могут обрабатываться поставщиками хостинга, электронной почты и других услуг, необходимых для работы сайта и ответов на запросы, либо раскрываться в случаях, предусмотренных законом."
+msgid "Your project could be next."
+msgstr "Ваш проект может стать следующим."
 
-msgid "6. Cookies and External Resources"
-msgstr "6. Файлы cookie и внешние ресурсы"
+msgid "Let's create something unique for your business."
+msgstr "Давайте создадим что-то уникальное для вашего бизнеса."
 
-msgid "This website may use essential cookies for security, language preferences and website functionality. External resources may receive technical information, such as your IP address, when loaded by your browser."
-msgstr "Сайт может использовать необходимые файлы cookie для обеспечения безопасности, сохранения языковых предпочтений и функциональности сайта. При загрузке браузером внешние ресурсы могут получать техническую информацию, например ваш IP-адрес."
-
-msgid "7. Data Retention"
-msgstr "7. Срок хранения данных"
-
-msgid "Personal information is retained for as long as reasonably necessary to respond to requests, manage business relationships and comply with applicable legal obligations."
-msgstr "Персональные данные хранятся столько, сколько обоснованно необходимо для ответов на запросы, поддержания деловых отношений и соблюдения применимых правовых обязательств."
-
-msgid "8. Your Rights"
-msgstr "8. Ваши права"
-
-msgid "Subject to applicable law, you may request access to your personal information, correction of inaccurate information or deletion where applicable."
-msgstr "В соответствии с применимым законодательством вы можете запросить доступ к своим персональным данным, исправление неточных данных или их удаление в предусмотренных случаях."
-
-msgid "9. Changes to This Policy"
-msgstr "9. Изменения настоящей политики"
-
-msgid "This Privacy Policy may be updated to reflect changes in website functionality, business practices or legal requirements."
-msgstr "Настоящая политика конфиденциальности может обновляться с учётом изменений функциональности сайта, деловой практики или требований законодательства."
-
-msgid "10. Contact Information"
-msgstr "10. Контактная информация"
-
-msgid "For questions regarding this Privacy Policy or your personal information, please contact Dariia Studio."
-msgstr "По вопросам настоящей политики конфиденциальности или ваших персональных данных обращайтесь в Dariia Studio."
-
-msgid "Back to homepage"
-msgstr "Вернуться на главную"
+msgid "Start a project"
+msgstr "Начать проект"
 
 # ==================== PROJECT DETAIL ====================
 
@@ -268,63 +243,94 @@ msgstr "Хотите что-то подобное?"
 msgid "Let's create a digital solution tailored to your business."
 msgstr "Давайте создадим цифровое решение специально для вашего бизнеса."
 
-msgid "Discuss your project"
-msgstr "Обсудить проект"
-
 msgid "Project image"
 msgstr "Изображение проекта"
 
-# ==================== PROJECTS ====================
+# ==================== PRIVACY POLICY ====================
 
-msgid "Explore websites, web applications and digital solutions developed by Dariia Studio."
-msgstr "Познакомьтесь с сайтами, веб-приложениями и цифровыми решениями, разработанными Dariia Studio."
+msgid "Learn how Dariia Studio collects, uses and protects your personal information."
+msgstr "Узнайте, как Dariia Studio собирает, использует и защищает ваши персональные данные."
 
-msgid "Selected work"
-msgstr "Избранные работы"
+msgid "Legal information"
+msgstr "Правовая информация"
 
-msgid "My Projects"
-msgstr "Мои проекты"
+msgid "Your privacy matters."
+msgstr "Ваша конфиденциальность важна."
 
-msgid "Different businesses. Individual solutions."
-msgstr "Разный бизнес. Индивидуальные решения."
+msgid "1. Introduction"
+msgstr "1. Введение"
 
-msgid "View project"
-msgstr "Посмотреть проект"
+msgid "Dariia Studio respects your privacy. This policy explains how personal information submitted through this website is collected, used and protected."
+msgstr "Dariia Studio уважает вашу конфиденциальность. Настоящая политика объясняет, как собираются, используются и защищаются персональные данные, предоставленные через этот сайт."
 
-msgid "New projects are coming soon."
-msgstr "Скоро появятся новые проекты."
+msgid "2. Information We Collect"
+msgstr "2. Какие данные мы собираем"
 
-msgid "Your project could be next."
-msgstr "Ваш проект может стать следующим."
+msgid "When you submit a contact request, we collect your phone number, email address or both, depending on the information you choose to provide."
+msgstr "При отправке заявки мы собираем ваш номер телефона, адрес электронной почты или оба контактных реквизита в зависимости от предоставленной вами информации."
 
-msgid "Let's create something unique for your business."
-msgstr "Давайте создадим что-то уникальное для вашего бизнеса."
+msgid "Additional information, such as your name, project requirements and estimated budget, may be collected during further communication with you."
+msgstr "Дополнительная информация, такая как ваше имя, требования к проекту и предполагаемый бюджет, может быть получена в ходе дальнейшего общения с вами."
 
-msgid "Start a project"
-msgstr "Начать проект"
+msgid "Providing this information is voluntary. However, without sufficient contact information, we may be unable to respond to your request."
+msgstr "Предоставление этих данных является добровольным. Однако без достаточной контактной информации мы можем не иметь возможности ответить на вашу заявку."
 
-# ==================== SERVICES ====================
+msgid "3. How We Use Your Information"
+msgstr "3. Как мы используем ваши данные"
 
-msgid "Professional website development, backend solutions, business automation, SEO and Google Business Profile services."
-msgstr "Профессиональная разработка сайтов, backend-решения, автоматизация бизнеса, SEO и Google Business Profile."
+msgid "Your information is used to respond to inquiries, discuss potential projects, prepare proposals, manage client communication and provide requested services."
+msgstr "Ваши данные используются для ответов на запросы, обсуждения потенциальных проектов, подготовки предложений, общения с клиентами и предоставления запрошенных услуг."
 
-msgid "What I do"
-msgstr "Чем я занимаюсь"
+msgid "Submitting a contact request does not constitute consent to receive unrelated marketing communications."
+msgstr "Отправка заявки не означает согласия на получение рекламных сообщений, не связанных с вашим запросом."
 
-msgid "Digital Solutions"
-msgstr "Цифровые решения"
+msgid "4. Data Storage and Security"
+msgstr "4. Хранение и безопасность данных"
 
-msgid "From simple websites to complex business systems. Digital solutions designed around your business."
-msgstr "От простых сайтов до сложных бизнес-систем. Цифровые решения с учётом потребностей вашего бизнеса."
+msgid "Contact requests and relevant client communication details may be stored in our internal customer relationship management system (CRM)."
+msgstr "Заявки и сведения, относящиеся к общению с клиентами, могут храниться в нашей внутренней системе управления взаимоотношениями с клиентами (CRM)."
 
-msgid "New services are coming soon."
-msgstr "Скоро появятся новые услуги."
+msgid "We take reasonable technical and organizational measures to protect personal information against unauthorized access, disclosure or loss."
+msgstr "Мы принимаем разумные технические и организационные меры для защиты персональных данных от несанкционированного доступа, раскрытия или утраты."
 
-msgid "Have a project in mind?"
-msgstr "Есть идея для проекта?"
+msgid "5. Third-Party Services"
+msgstr "5. Сторонние сервисы"
 
-msgid "Let's turn your ideas into digital solutions."
-msgstr "Давайте превратим ваши идеи в цифровые решения."
+msgid "We do not sell personal information. Information may be processed by hosting, email and other service providers necessary to operate the website and respond to requests, or disclosed where required by law."
+msgstr "Мы не продаём персональные данные. Данные могут обрабатываться поставщиками хостинга, электронной почты и других услуг, необходимых для работы сайта и ответов на запросы, либо раскрываться в случаях, предусмотренных законом."
 
-msgid "Let's talk"
-msgstr "Давайте обсудим"
+msgid "If you choose to contact us through WhatsApp or other external platforms, your information may also be processed in accordance with the privacy policies of those platforms."
+msgstr "Если вы решите связаться с нами через WhatsApp или другие внешние платформы, ваши данные также могут обрабатываться в соответствии с политиками конфиденциальности этих платформ."
+
+msgid "6. Cookies and External Resources"
+msgstr "6. Файлы cookie и внешние ресурсы"
+
+msgid "This website may use essential cookies for security, language preferences and website functionality. External resources may receive technical information, such as your IP address, when loaded by your browser."
+msgstr "Сайт может использовать необходимые файлы cookie для обеспечения безопасности, сохранения языковых предпочтений и функциональности сайта. При загрузке браузером внешние ресурсы могут получать техническую информацию, например ваш IP-адрес."
+
+msgid "7. Data Retention"
+msgstr "7. Срок хранения данных"
+
+msgid "Personal information is retained for as long as reasonably necessary to respond to requests, manage business relationships and comply with applicable legal obligations."
+msgstr "Персональные данные хранятся столько, сколько обоснованно необходимо для ответов на запросы, поддержания деловых отношений и соблюдения применимых правовых обязательств."
+
+msgid "8. Your Rights"
+msgstr "8. Ваши права"
+
+msgid "Subject to applicable law, you may request access to your personal information, correction of inaccurate information or deletion where applicable."
+msgstr "В соответствии с применимым законодательством вы можете запросить доступ к своим персональным данным, исправление неточных данных или их удаление в предусмотренных случаях."
+
+msgid "9. Changes to This Policy"
+msgstr "9. Изменения настоящей политики"
+
+msgid "This Privacy Policy may be updated to reflect changes in website functionality, business practices or legal requirements."
+msgstr "Настоящая политика конфиденциальности может обновляться с учётом изменений функциональности сайта, деловой практики или требований законодательства."
+
+msgid "10. Contact Information"
+msgstr "10. Контактная информация"
+
+msgid "For questions regarding this Privacy Policy or your personal information, please contact Dariia Studio."
+msgstr "По вопросам настоящей политики конфиденциальности или ваших персональных данных обращайтесь в Dariia Studio."
+
+msgid "Back to homepage"
+msgstr "Вернуться на главную"

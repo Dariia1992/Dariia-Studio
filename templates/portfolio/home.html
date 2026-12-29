@@ -23,9 +23,13 @@
             <p class="home-description">
 
                 {% if site_settings.headline %}
+
                     {{ site_settings.headline }}
+
                 {% else %}
-                    {% trans "From landing pages to online stores and complex web applications. Development, automation and digital solutions for your business." %}
+
+                    {% trans "Websites, web applications and digital solutions for your business." %}
+
                 {% endif %}
 
             </p>
@@ -43,6 +47,14 @@
             <a href="{% url 'portfolio:contact' %}" class="home-nav-link">{% trans "Contact" %}</a>
 
         </nav>
+
+        <div class="home-cta">
+
+            <a href="{% url 'portfolio:contact' %}" class="studio-button">
+                {% trans "Discuss your project" %}
+            </a>
+
+        </div>
 
     </div>
 

@@ -1,4 +1,5 @@
 from django.db import models
+from django.utils.translation import gettext_lazy as _
 
 
 class Service(models.Model):
@@ -21,12 +22,12 @@ class Service(models.Model):
 class Project(models.Model):
 
     class Category(models.TextChoices):
-        LANDING = 'landing', 'Лендинг'
-        CORPORATE = 'corporate', 'Корпоративный сайт'
-        ECOMMERCE = 'ecommerce', 'Интернет-магазин'
-        WEB_APP = 'web_app', 'Веб-приложение'
-        AUTOMATION = 'automation', 'Автоматизация'
-        OTHER = 'other', 'Другое'
+        LANDING = 'landing', _('Landing Page')
+        CORPORATE = 'corporate', _('Corporate Website')
+        ECOMMERCE = 'ecommerce', _('E-commerce')
+        WEB_APP = 'web_app', _('Web Application')
+        AUTOMATION = 'automation', _('Automation')
+        OTHER = 'other', _('Other')
 
     title = models.CharField('Название проекта', max_length=200)
     slug = models.SlugField('URL проекта', max_length=200, unique=True)
@@ -79,11 +80,11 @@ class ContactRequest(models.Model):
         COMPLETED = 'completed', 'Завершено'
         REJECTED = 'rejected', 'Отказ'
 
-    name = models.CharField('Имя клиента', max_length=150)
+    name = models.CharField('Имя клиента', max_length=150, blank=True)
     email = models.EmailField('Email', blank=True)
     phone = models.CharField('Телефон', max_length=30, blank=True)
     service = models.ForeignKey(Service, on_delete=models.SET_NULL, null=True, blank=True, verbose_name='Услуга')
-    message = models.TextField('Сообщение')
+    message = models.TextField('Сообщение', blank=True)
     status = models.CharField('Статус', max_length=20, choices=Status.choices, default=Status.NEW)
     budget = models.DecimalField('Бюджет (₪)', max_digits=10, decimal_places=2, null=True, blank=True)
     notes = models.TextField('Внутренние заметки', blank=True)
@@ -97,7 +98,7 @@ class ContactRequest(models.Model):
         ordering = ['-created_at']
 
     def __str__(self):
-        return self.name
+        return self.name or self.phone or self.email or f'Заявка №{self.pk}'
 
 
 class SiteSettings(models.Model):

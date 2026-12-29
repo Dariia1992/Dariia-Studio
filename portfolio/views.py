@@ -3,6 +3,7 @@ from django.shortcuts import render, redirect, get_object_or_404
 from django.contrib import messages
 from django.core.mail import send_mail
 from django.conf import settings
+from django.utils import timezone
 from django.utils.translation import gettext as _
 from .models import Service, Project, SiteSettings
 from .forms import ContactRequestForm
@@ -58,14 +59,15 @@ def notify_new_request(contact_request):
         return
 
     subject = f'Новая заявка | Dariia Studio #{contact_request.pk}'
+    created_at = timezone.localtime(contact_request.created_at).strftime('%d.%m.%Y %H:%M')
 
     message = (
-        f'Клиент: {contact_request.name}\n'
-        f'Email: {contact_request.email or "Не указан"}\n'
+        f'Новая заявка с сайта Dariia Studio\n\n'
+        f'Номер заявки: #{contact_request.pk}\n'
         f'Телефон: {contact_request.phone or "Не указан"}\n'
-        f'Услуга: {contact_request.service or "Не указана"}\n'
-        f'Бюджет: {contact_request.budget if contact_request.budget is not None else "Не указан"}\n\n'
-        f'Сообщение:\n{contact_request.message}'
+        f'Email: {contact_request.email or "Не указан"}\n'
+        f'Дата: {created_at}\n\n'
+        f'Клиент ожидает обратной связи.'
     )
 
     try:

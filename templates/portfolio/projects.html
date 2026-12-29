@@ -18,8 +18,6 @@
 
         <div class="section-heading">
 
-            <span class="section-eyebrow">{% trans "Selected work" %}</span>
-
             <h1 class="section-title">{% trans "My Projects" %}</h1>
 
             <p class="section-description">{% trans "Different businesses. Individual solutions." %}</p>
@@ -35,26 +33,22 @@
                     <div class="project-image">
 
                         {% if project.image %}
+
                             <img src="{{ project.image.url }}" alt="{{ project.title }}" loading="lazy">
+
                         {% else %}
+
                             <div class="project-image-placeholder">
-                                <i class="bi bi-window"></i>
+                                <i class="bi bi-window" aria-hidden="true"></i>
                             </div>
+
                         {% endif %}
 
                     </div>
 
                     <div class="project-content">
 
-                        <span class="project-category">{{ project.get_category_display }}</span>
-
                         <h2 class="project-title">{{ project.title }}</h2>
-
-                        <p class="project-description">{{ project.short_description }}</p>
-
-                        {% if project.technologies %}
-                            <div class="project-technologies">{{ project.technologies }}</div>
-                        {% endif %}
 
                         <span class="project-link">{% trans "View project" %}</span>
 
@@ -76,7 +70,9 @@
 
             <p>{% trans "Let's create something unique for your business." %}</p>
 
-            <a href="{% url 'portfolio:contact' %}" class="studio-button">{% trans "Start a project" %}</a>
+            <a href="{% url 'portfolio:contact' %}" class="studio-button">
+                {% trans "Start a project" %}
+            </a>
 
         </div>
 
