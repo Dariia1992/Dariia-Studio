@@ -20,49 +20,131 @@
 
             <h1 class="section-title">{% trans "My Projects" %}</h1>
 
-            <p class="section-description">{% trans "Different businesses. Individual solutions." %}</p>
+            <p class="section-description">
+                {% trans "Different businesses. Individual solutions." %}
+            </p>
 
         </div>
 
-        <div class="projects-grid">
+        {% if projects %}
 
-            {% for project in projects %}
+            <div class="project-showcase" id="projectShowcase">
 
-                <a href="{% url 'portfolio:project_detail' project.slug %}" class="project-card">
+                <!-- Project Navigation -->
 
-                    <div class="project-image">
+                <div class="project-showcase-menu">
 
-                        {% if project.image %}
+                    {% for project in projects %}
 
-                            <img src="{{ project.image.url }}" alt="{{ project.title }}" loading="lazy">
+                        <a href="{% url 'portfolio:project_detail' project.slug %}"
+                           class="project-showcase-link {% if forloop.first %}is-active{% endif %}"
+                           data-project-title="{{ project.title }}"
+                           data-project-category="{{ project.get_category_display }}"
+                           data-project-image="{% if project.image %}{{ project.image.url }}{% endif %}">
 
-                        {% else %}
+                            <!-- Mobile Cover -->
 
-                            <div class="project-image-placeholder">
-                                <i class="bi bi-window" aria-hidden="true"></i>
+                            <div class="project-showcase-mobile-image">
+
+                                {% if project.image %}
+
+                                    <img src="{{ project.image.url }}"
+                                         alt="{{ project.title }}"
+                                         loading="lazy">
+
+                                {% else %}
+
+                                    <div class="project-image-placeholder">
+                                        <i class="bi bi-window" aria-hidden="true"></i>
+                                    </div>
+
+                                {% endif %}
+
                             </div>
 
-                        {% endif %}
+                            <!-- Project Name -->
+
+                            <div class="project-showcase-label">
+
+                                <h2>{{ project.title }}</h2>
+
+                                <span>{{ project.get_category_display }}</span>
+
+                            </div>
+
+                            <i class="bi bi-arrow-up-right project-showcase-arrow" aria-hidden="true"></i>
+
+                        </a>
+
+                    {% endfor %}
+
+                </div>
+
+                <!-- Desktop Preview -->
+
+                {% with first_project=projects.0 %}
+
+                    <div class="project-showcase-preview" id="projectShowcasePreview" hidden>
+
+                        <a href="{% url 'portfolio:project_detail' first_project.slug %}" class="project-preview-card" id="projectPreviewLink">
+
+                            <div class="project-preview-image">
+
+                                <img id="projectPreviewImage"
+                                     {% if first_project.image %}
+                                         src="{{ first_project.image.url }}"
+                                     {% else %}
+                                         hidden
+                                     {% endif %}
+                                     alt="{{ first_project.title }}"
+                                     fetchpriority="high">
+
+                                <div class="project-image-placeholder"
+                                     id="projectPreviewPlaceholder"
+                                     {% if first_project.image %}hidden{% endif %}>
+
+                                    <i class="bi bi-window" aria-hidden="true"></i>
+
+                                </div>
+
+                            </div>
+
+                            <div class="project-preview-content">
+
+                                <div>
+
+                                    <h2 id="projectPreviewTitle">
+                                        {{ first_project.title }}
+                                    </h2>
+
+                                    <p id="projectPreviewCategory">
+                                        {{ first_project.get_category_display }}
+                                    </p>
+
+                                </div>
+
+                                <span class="project-preview-link">
+                                    {% trans "View project" %}
+                                    <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                                </span>
+
+                            </div>
+
+                        </a>
 
                     </div>
 
-                    <div class="project-content">
+                {% endwith %}
 
-                        <h2 class="project-title">{{ project.title }}</h2>
+            </div>
 
-                        <span class="project-link">{% trans "View project" %}</span>
+        {% else %}
 
-                    </div>
+            <p class="projects-empty">
+                {% trans "New projects are coming soon." %}
+            </p>
 
-                </a>
-
-            {% empty %}
-
-                <p class="projects-empty">{% trans "New projects are coming soon." %}</p>
-
-            {% endfor %}
-
-        </div>
+        {% endif %}
 
         <div class="services-cta">
 

@@ -134,6 +134,129 @@ document.addEventListener('DOMContentLoaded', () => {
 
     }
 
+    // ==================== PROJECT SHOWCASE ====================
+
+    const showcase = document.querySelector('#projectShowcase');
+
+    if (showcase) {
+
+        const links = Array.from(showcase.querySelectorAll('.project-showcase-link'));
+        const preview = showcase.querySelector('#projectShowcasePreview');
+        const previewLink = showcase.querySelector('#projectPreviewLink');
+        const previewImage = showcase.querySelector('#projectPreviewImage');
+        const previewPlaceholder = showcase.querySelector('#projectPreviewPlaceholder');
+        const previewTitle = showcase.querySelector('#projectPreviewTitle');
+        const previewCategory = showcase.querySelector('#projectPreviewCategory');
+        const desktop = window.matchMedia('(min-width: 992px)');
+
+        if (links.length && preview && previewLink && previewImage &&
+            previewPlaceholder && previewTitle && previewCategory) {
+
+            let activeLink = null;
+
+            const showPlaceholder = () => {
+
+                previewImage.hidden = true;
+                previewPlaceholder.hidden = false;
+
+            };
+
+            previewImage.addEventListener('error', showPlaceholder);
+
+            const selectProject = (link, animate = true) => {
+
+                if (activeLink === link) return;
+
+                activeLink = link;
+
+                links.forEach(item => {
+
+                    item.classList.toggle('is-active', item === link);
+
+                });
+
+                const {
+                    projectTitle = '',
+                    projectCategory = '',
+                    projectImage = ''
+                } = link.dataset;
+
+                previewLink.href = link.href;
+                previewTitle.textContent = projectTitle;
+                previewCategory.textContent = projectCategory;
+                previewImage.alt = projectTitle;
+
+                if (projectImage) {
+
+                    previewPlaceholder.hidden = true;
+                    previewImage.hidden = false;
+                    previewImage.src = projectImage;
+
+                    if (previewImage.complete && !previewImage.naturalWidth) {
+
+                        showPlaceholder();
+
+                    }
+
+                } else {
+
+                    previewImage.removeAttribute('src');
+                    showPlaceholder();
+
+                }
+
+                previewLink.classList.remove('is-changing');
+
+                if (animate && !reducedMotion.matches) {
+
+                    void previewLink.offsetWidth;
+
+                    previewLink.classList.add('is-changing');
+
+                }
+
+            };
+
+            previewLink.addEventListener('animationend', event => {
+
+                if (event.animationName === 'projectPreviewReveal') {
+
+                    previewLink.classList.remove('is-changing');
+
+                }
+
+            });
+
+            links.forEach(link => {
+
+                link.addEventListener('pointerenter', event => {
+
+                    if (desktop.matches && event.pointerType !== 'touch') {
+
+                        selectProject(link);
+
+                    }
+
+                });
+
+                link.addEventListener('focus', () => {
+
+                    if (desktop.matches) selectProject(link);
+
+                });
+
+            });
+
+            selectProject(links[0], false);
+
+            preview.hidden = false;
+
+            showcase.classList.add('is-enhanced');
+
+        }
+
+    }
+
     // ==================== PROJECT GALLERY ====================
 
     if (modal && modalImage) {
@@ -175,6 +298,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     if (!entry.isIntersecting) return;
 
                     entry.target.classList.add('is-visible');
+
                     signatureObserver.unobserve(entry.target);
 
                 });
@@ -224,7 +348,9 @@ document.addEventListener('DOMContentLoaded', () => {
         const secretCaption = developerModal.querySelector('#terminalSecretCaption');
         const secretFigure = developerModal.querySelector('.terminal-secret-figure');
 
-        const secretItems = Array.from(developerModal.querySelectorAll('#terminalSecretData [data-image]')).map(item => ({
+        const secretItems = Array.from(
+            developerModal.querySelectorAll('#terminalSecretData [data-image]')
+        ).map(item => ({
             image: item.dataset.image,
             caption: item.dataset.caption,
             alt: item.dataset.alt
@@ -238,6 +364,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const resetSecret = () => {
 
             secretRequestId++;
+
             lastSecretIndex = -1;
 
             if (secretButton) {
@@ -268,18 +395,22 @@ document.addEventListener('DOMContentLoaded', () => {
 
             if (!developerModal.open || !secretItems.length) return;
 
-            if (!secretButton || !secretLabel || !secretContent || !secretImage || !secretCaption || !secretFigure) return;
+            if (!secretButton || !secretLabel || !secretContent ||
+                !secretImage || !secretCaption || !secretFigure) return;
 
             const availableIndexes = secretItems
                 .map((item, index) => index)
                 .filter(index => index !== lastSecretIndex || secretItems.length === 1);
 
-            const randomIndex = availableIndexes[Math.floor(Math.random() * availableIndexes.length)];
+            const randomIndex = availableIndexes[
+                Math.floor(Math.random() * availableIndexes.length)
+            ];
 
             const item = secretItems[randomIndex];
             const requestId = ++secretRequestId;
 
             secretButton.disabled = true;
+
             secretLabel.textContent = '> Loading unexpected feature...';
 
             try {
@@ -301,6 +432,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 secretContent.hidden = false;
 
                 secretButton.setAttribute('aria-expanded', 'true');
+
                 secretLabel.textContent = '> One more bug?';
 
                 secretFigure.classList.remove('is-revealing');
@@ -492,6 +624,7 @@ document.addEventListener('DOMContentLoaded', () => {
             lastDeveloperTrigger = trigger;
 
             developerModal.showModal();
+
             developerModal.scrollTop = 0;
 
             animateTerminal();
@@ -605,6 +738,7 @@ document.addEventListener('DOMContentLoaded', () => {
         developerModal.addEventListener('close', () => {
 
             resetTerminal();
+
             resetClicks();
 
             lastDeveloperTrigger?.focus({ preventScroll: true });
