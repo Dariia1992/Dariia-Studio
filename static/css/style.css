@@ -283,7 +283,7 @@ img { max-width: 100%; height: auto; }
 
 .project-showcase-menu { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; min-width: 0; }
 
-.project-showcase-link { position: relative; display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 10px 16px; min-width: 0; padding: 10px; color: var(--color-text); text-decoration: none; background: rgba(30,27,36,.72); border: 1px solid var(--color-border); border-radius: 8px; backdrop-filter: blur(12px); transition: background .3s ease, border-color .3s ease, color .3s ease; }
+.project-showcase-link { position: relative; display: grid; grid-template-columns: minmax(0,1fr); align-items: center; gap: 10px 16px; min-width: 0; padding: 10px; color: var(--color-text); text-decoration: none; background: rgba(30,27,36,.72); border: 1px solid var(--color-border); border-radius: 8px; backdrop-filter: blur(12px); transition: background .3s ease, border-color .3s ease, color .3s ease; }
 
 .project-showcase-link:hover, .project-showcase-link:focus-visible { color: var(--color-accent); border-color: rgba(205,181,237,.65); }
 
@@ -298,8 +298,6 @@ img { max-width: 100%; height: auto; }
 .project-showcase-label span { display: block; color: var(--color-muted); font-size: 12px; line-height: 1.5; overflow-wrap: anywhere; }
 
 .project-showcase-arrow, .project-preview-link i { display: none; }
-
-.project-showcase-link { grid-template-columns: minmax(0,1fr); }
 
 .project-showcase-preview { display: none; min-width: 0; }
 
@@ -1070,7 +1068,6 @@ html[dir="rtl"] .home-page .signature-tagline { letter-spacing: normal; }
     .technology-item:hover,
     .contact-socials a:hover { translate: none; }
 
-    .project-showcase-link:hover .project-showcase-arrow,
     .project-gallery-item:hover img,
     .footer-socials a:hover,
     .contact-submit:hover i,
@@ -1088,5 +1085,34 @@ html[dir="rtl"] .home-page .signature-tagline { letter-spacing: normal; }
     .terminal-secret-figure.is-revealing { animation: none !important; }
 
     .signature-name:hover { transform: rotate(-5deg); }
+
+}
+
+/* ==================== CINEMATIC PROJECT CREDITS ==================== */
+
+@keyframes projectCredits {
+    from { opacity: 0; transform: translateY(70px); filter: blur(5px); }
+    to { opacity: 1; transform: translateY(0); filter: blur(0); }
+}
+
+@media (min-width: 992px) and (prefers-reduced-motion: no-preference) {
+
+    .project-showcase.is-enhanced { animation: none; }
+
+    .project-showcase.is-enhanced .project-showcase-label { animation: projectCredits 1.4s cubic-bezier(.22,1,.36,1) var(--credit-delay,.65s) backwards; }
+
+    .project-showcase-link:nth-child(1) { --credit-delay: .65s; }
+
+    .project-showcase-link:nth-child(2) { --credit-delay: 1.05s; }
+
+    .project-showcase-link:nth-child(3) { --credit-delay: 1.45s; }
+
+    .project-showcase-link:nth-child(4) { --credit-delay: 1.85s; }
+
+    .project-showcase-link:nth-child(5) { --credit-delay: 2.25s; }
+
+    .project-showcase-link:nth-child(6) { --credit-delay: 2.65s; }
+
+    .project-showcase.is-enhanced .project-showcase-link:focus-visible .project-showcase-label { animation: none; }
 
 }

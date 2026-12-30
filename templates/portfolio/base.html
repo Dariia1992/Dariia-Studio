@@ -33,7 +33,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
 
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="{% static 'css/style.css' %}?v=6">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}?v=8">
 
     {% block extra_css %}{% endblock %}
 
@@ -72,6 +72,7 @@
     {% include 'includes/footer.html' %}
 
     <!-- Secret Developer Mode -->
+
     <dialog class="developer-modal" id="developerModal" dir="ltr" lang="en" aria-labelledby="developerTitle">
 
         <div class="developer-terminal">
@@ -98,6 +99,8 @@
 
             <div class="developer-terminal-body">
 
+                <!-- Terminal Status -->
+
                 <div class="terminal-status">
 
                     <p class="terminal-line terminal-success">&gt; Developer mode activated.</p>
@@ -105,6 +108,8 @@
                     <p class="terminal-line">&gt; Access granted.</p>
 
                 </div>
+
+                <!-- DRY Principle -->
 
                 <div class="terminal-principle">
 
@@ -116,6 +121,8 @@
 
                 </div>
 
+                <!-- Terminal Code -->
+
                 <div class="terminal-code">
 
                     <pre><code><span class="code-keyword">while</span> coffee:
@@ -124,6 +131,8 @@
     improve()</code></pre>
 
                 </div>
+
+                <!-- Technology Stack -->
 
                 <div class="terminal-stack">
 
@@ -142,6 +151,8 @@
                     </div>
 
                 </div>
+
+                <!-- Terminal Result -->
 
                 <p class="terminal-result">
 
